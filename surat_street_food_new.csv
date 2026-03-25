@@ -1,0 +1,801 @@
+﻿Transaction_ID,Food_Item,Category,Vendor_Name,Area,Address,Price_Rs,Rating,Orders_Per_Day
+TXN00001,Bhel Puri,Chaat,Bombay Bhel Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",44.28,4,80
+TXN00002,Fried Rice,Chinese,Noodle House,Bharthana,"Bharthana Cross Road, NH-48",135.64,5,434
+TXN00003,Undhiyu,Gujarati,Jay Shankar Snacks,Bharthana,"Bharthana Cross Road, NH-48",94.96,5,596
+TXN00004,Bhungda Batata,Surat Special,Nylon Khaman Bhai,Ring Road,"Ring Road, near Lal Darwaja",38.24,4,338
+TXN00005,Locho,Surat Special,Original Fafda Bhai,Bhestan,"Bhestan Cross Road, Canal Road",53.1,1,273
+TXN00006,Locho,Surat Special,Samik Khaman,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",37.12,4,447
+TXN00007,Khawsa,Surat Special,Krishna Aloo Puri,Pal,"Pal Gam, Pal-Bhatha Road",39.93,4,209
+TXN00008,Chinese Puff Pav,Fast Food,Teen Junction,Udhna,"Udhna Darwaja, Udhna Main Road",94.89,4,92
+TXN00009,Nankhatai,Sweets,Surti Pedha House,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",20.5,3,78
+TXN00010,Ghari,Sweets,Ghari Ghar,Sarthana,Sarthana Nature Park Road,116.89,3,371
+TXN00011,Aloo Puri,Surat Special,Khalid Bhai Aloo Puri,Sachin,"Sachin GIDC Main Gate, Sachin Road",31.98,4,244
+TXN00012,Hakka Noodles,Chinese,Manchurian Point,Ring Road,"Ring Road, near Lal Darwaja",131.98,3,314
+TXN00013,Burger,Fast Food,Teen Junction,Pal,"Pal Gam, Pal-Bhatha Road",94.0,5,48
+TXN00014,Cheese Locho,Surat Special,Khalid Bhai Aloo Puri,VIP Road,"VIP Road, Vesu-Ichchhapor",71.02,4,223
+TXN00015,Locho,Surat Special,Bapa Sitaram Centre,Pal,"Pal Gam, Pal-Bhatha Road",42.4,5,293
+TXN00016,Locho,Surat Special,Krishna Aloo Puri,Sarthana,Sarthana Nature Park Road,38.07,4,191
+TXN00017,Idli Vada,South Indian,South Indian Express,Varachha,"Varachha Main Road, near Kapodra Char Rasta",63.59,5,37
+TXN00018,Bhajiya,Snack,Mixed Food Stall,Varachha,"Varachha Main Road, near Kapodra Char Rasta",28.88,3,472
+TXN00019,Vada Pav,Street Snack,Mumbai Dabeli,Sachin,"Sachin GIDC Main Gate, Sachin Road",30.18,4,80
+TXN00020,Idli Vada,South Indian,South Indian Express,Varachha,"Varachha Main Road, near Kapodra Char Rasta",39.53,3,125
+TXN00021,Nankhatai,Sweets,Jalebi Corner,Bharthana,"Bharthana Cross Road, NH-48",36.39,5,481
+TXN00022,Sev Khamani,Surat Special,Surti Locho House,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",24.23,4,36
+TXN00023,Idli Vada,South Indian,Sagar Idli House,Nanpura,"Nanpura Main Road, near Clock Tower",38.32,2,410
+TXN00024,Bhel Puri,Chaat,Chaat Corner,Ring Road,"Ring Road, near Lal Darwaja",41.07,4,552
+TXN00025,Dabeli,Street Snack,Kolhapuri Corner,Nanpura,"Nanpura Main Road, near Clock Tower",31.39,4,425
+TXN00026,Frankie,Fast Food,Teen Junction,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",74.16,5,255
+TXN00027,Cheese Locho,Surat Special,Krishna Aloo Puri,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",77.94,5,309
+TXN00028,Bhajiya,Snack,Street Corner,Pal,"Pal Gam, Pal-Bhatha Road",42.63,5,157
+TXN00029,Bhungda Batata,Surat Special,Bapa Sitaram Centre,Pal,"Pal Gam, Pal-Bhatha Road",20.67,3,581
+TXN00030,Khawsa,Surat Special,Ponk Market Stall,Katargam,"Katargam Road, opp. Katargam Bus Stand",40.32,3,264
+TXN00031,Nankhatai,Sweets,Jalebi Corner,Bharthana,"Bharthana Cross Road, NH-48",18.31,5,104
+TXN00032,Locho,Surat Special,Bapa Sitaram Centre,Udhna,"Udhna Darwaja, Udhna Main Road",43.54,5,70
+TXN00033,Khawsa,Surat Special,Bapa Sitaram Centre,Udhna,"Udhna Darwaja, Udhna Main Road",52.17,5,407
+TXN00034,Manchurian,Chinese,Manchurian Point,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",68.53,3,56
+TXN00035,Hakka Noodles,Chinese,Manchurian Point,Udhna,"Udhna Darwaja, Udhna Main Road",113.77,4,484
+TXN00036,Pizza Sandwich,Fast Food,Teen Junction,Nanpura,"Nanpura Main Road, near Clock Tower",135.43,4,587
+TXN00037,Idli Vada,South Indian,South Indian Express,Katargam,"Katargam Road, opp. Katargam Bus Stand",68.35,3,321
+TXN00038,Rasawala Khaman,Surat Special,Original Fafda Bhai,Ring Road,"Ring Road, near Lal Darwaja",22.05,5,40
+TXN00039,Cold Coco,Drinks,Cold Point,Rander,"Rander Road, near Rander Bridge",66.08,4,339
+TXN00040,Vada Pav,Street Snack,Kolhapuri Corner,Katargam,"Katargam Road, opp. Katargam Bus Stand",39.91,5,98
+TXN00041,Sev Khamani,Surat Special,Original Fafda Bhai,Varachha,"Varachha Main Road, near Kapodra Char Rasta",20.94,4,273
+TXN00042,Collegian Bhel,Chaat,Raj Chaat House,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",49.85,4,511
+TXN00043,Aloo Puri,Surat Special,Original Fafda Bhai,Bhestan,"Bhestan Cross Road, Canal Road",38.97,4,325
+TXN00044,Dosa,South Indian,Sagar Idli House,Pal,"Pal Gam, Pal-Bhatha Road",84.68,4,71
+TXN00045,Dalwala Samosa,Surat Special,Krishna Aloo Puri,Sarthana,Sarthana Nature Park Road,35.48,5,201
+TXN00046,Thickshake,Drinks,Chai Sutta Bar,Ring Road,"Ring Road, near Lal Darwaja",60.47,3,73
+TXN00047,Dhokla,Gujarati,Rangoli Gujarati Swaad,Pal,"Pal Gam, Pal-Bhatha Road",43.7,5,526
+TXN00048,Bhajiya,Snack,Street Corner,Majura Gate,"Majura Gate, Ring Road Surat",58.33,4,110
+TXN00049,Ponk Vada,Surat Special,Samik Khaman,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",55.49,5,495
+TXN00050,Locho,Surat Special,Original Fafda Bhai,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",26.81,5,317
+TXN00051,Hakka Noodles,Chinese,Noodle House,Nanpura,"Nanpura Main Road, near Clock Tower",143.27,3,115
+TXN00052,Frankie,Fast Food,College Canteen,Sarthana,Sarthana Nature Park Road,58.44,4,527
+TXN00053,Manchurian,Chinese,Manchurian Point,VIP Road,"VIP Road, Vesu-Ichchhapor",128.96,5,431
+TXN00054,Momo,Fast Food,Hungry Point,Nanpura,"Nanpura Main Road, near Clock Tower",95.51,4,217
+TXN00055,Bhungda Batata,Surat Special,Bapa Sitaram Centre,Chowk Bazaar,"Chowk Bazaar, Old City Surat",46.55,4,212
+TXN00056,Chinese Rolls,Chinese,Manchurian Point,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",72.07,4,378
+TXN00057,Rasawala Khaman,Surat Special,Bapa Sitaram Centre,Chowk Bazaar,"Chowk Bazaar, Old City Surat",35.61,4,137
+TXN00058,Cheese Locho,Surat Special,Gopal Khaman Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",58.48,5,280
+TXN00059,Khawsa,Surat Special,Bapa Sitaram Centre,Chowk Bazaar,"Chowk Bazaar, Old City Surat",67.56,5,68
+TXN00060,Dhokla,Gujarati,Jay Shankar Snacks,Bharthana,"Bharthana Cross Road, NH-48",21.58,3,347
+TXN00061,Bhel Puri,Chaat,Raj Chaat House,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",39.52,3,406
+TXN00062,Dalwala Samosa,Surat Special,Ponk Market Stall,Nanpura,"Nanpura Main Road, near Clock Tower",23.41,4,32
+TXN00063,Burger,Fast Food,College Canteen,Chowk Bazaar,"Chowk Bazaar, Old City Surat",86.73,5,175
+TXN00064,Pani Puri,Chaat,Raj Chaat House,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",38.32,5,428
+TXN00065,Idli Vada,South Indian,Sagar Idli House,Pal,"Pal Gam, Pal-Bhatha Road",57.19,3,90
+TXN00066,Ponk Vada,Surat Special,Samik Khaman,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",69.29,5,373
+TXN00067,Sev Khamani,Surat Special,Bapa Sitaram Centre,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",25.01,5,339
+TXN00068,Maggie,Fast Food,Teen Junction,Ring Road,"Ring Road, near Lal Darwaja",47.22,2,247
+TXN00069,Khawsa,Surat Special,Khalid Bhai Aloo Puri,Bhestan,"Bhestan Cross Road, Canal Road",68.29,5,546
+TXN00070,Soup,Others,Street Corner,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",98.15,5,128
+TXN00071,Frankie,Fast Food,Fast Bites,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",86.75,3,448
+TXN00072,Cheese Locho,Surat Special,Bapa Sitaram Centre,VIP Road,"VIP Road, Vesu-Ichchhapor",67.84,3,189
+TXN00073,Aloo Puri,Surat Special,Samik Khaman,Adajan,"Adajan Patiya, near Bhatar Cross Road",44.92,5,118
+TXN00074,Pizza Sandwich,Fast Food,Quick Snack,Bhestan,"Bhestan Cross Road, Canal Road",112.21,2,352
+TXN00075,Ghari,Sweets,Mithai Wala,Bhestan,"Bhestan Cross Road, Canal Road",116.45,5,550
+TXN00076,Undhiyu,Gujarati,Mahalaxmi Farsan,Majura Gate,"Majura Gate, Ring Road Surat",146.1,2,153
+TXN00077,Frankie,Fast Food,College Canteen,Majura Gate,"Majura Gate, Ring Road Surat",68.18,4,483
+TXN00078,Khawsa,Surat Special,Surti Locho House,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",69.66,3,330
+TXN00079,Pani Puri,Chaat,Bombay Bhel Centre,Ring Road,"Ring Road, near Lal Darwaja",47.14,4,69
+TXN00080,Rasawala Khaman,Surat Special,Khalid Bhai Aloo Puri,Chowk Bazaar,"Chowk Bazaar, Old City Surat",46.36,5,197
+TXN00081,Chinese Puff Pav,Fast Food,Fusion Corner,Varachha,"Varachha Main Road, near Kapodra Char Rasta",92.04,4,392
+TXN00082,Masala Chai,Drinks,Cold Point,Chowk Bazaar,"Chowk Bazaar, Old City Surat",28.6,3,451
+TXN00083,Dhokla,Gujarati,Rangoli Gujarati Swaad,Sarthana,Sarthana Nature Park Road,46.43,5,60
+TXN00084,Khawsa,Surat Special,Original Fafda Bhai,Nanpura,"Nanpura Main Road, near Clock Tower",62.8,4,580
+TXN00085,Dhokla,Gujarati,Jay Shankar Snacks,VIP Road,"VIP Road, Vesu-Ichchhapor",36.69,5,553
+TXN00086,Dhokla,Gujarati,Shah Farsan Mart,Sarthana,Sarthana Nature Park Road,28.61,4,142
+TXN00087,Undhiyu,Gujarati,Mahalaxmi Farsan,Bhestan,"Bhestan Cross Road, Canal Road",93.9,4,477
+TXN00088,Masala Chai,Drinks,Coco House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",12.57,3,484
+TXN00089,Momo,Fast Food,Hungry Point,Nanpura,"Nanpura Main Road, near Clock Tower",117.41,3,364
+TXN00090,Ragda Pattice,Chaat,Sev Puri House,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",61.55,3,513
+TXN00091,Sev Khamani,Surat Special,Jani Locho,VIP Road,"VIP Road, Vesu-Ichchhapor",29.03,5,430
+TXN00092,Ghari,Sweets,Surti Pedha House,Nanpura,"Nanpura Main Road, near Clock Tower",67.67,4,239
+TXN00093,Khaja,Sweets,Surti Pedha House,VIP Road,"VIP Road, Vesu-Ichchhapor",58.94,5,256
+TXN00094,Patra,Gujarati,Rangoli Gujarati Swaad,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",38.43,2,62
+TXN00095,Frankie,Fast Food,Fusion Corner,Udhna,"Udhna Darwaja, Udhna Main Road",67.68,1,511
+TXN00096,Collegian Bhel,Chaat,Bombay Bhel Centre,Bharthana,"Bharthana Cross Road, NH-48",69.88,4,426
+TXN00097,Bhajiya,Snack,Quick Byte,Bhestan,"Bhestan Cross Road, Canal Road",41.08,5,104
+TXN00098,Vada Pav,Street Snack,Street Bites,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",22.47,4,51
+TXN00099,Aloo Puri,Surat Special,Krishna Aloo Puri,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",58.03,3,50
+TXN00100,Rasawala Khaman,Surat Special,Surti Locho House,Majura Gate,"Majura Gate, Ring Road Surat",39.16,4,482
+TXN00101,Aloo Puri,Surat Special,Khalid Bhai Aloo Puri,Adajan,"Adajan Patiya, near Bhatar Cross Road",32.83,5,191
+TXN00102,Masala Chai,Drinks,Cold Point,Adajan,"Adajan Patiya, near Bhatar Cross Road",23.03,4,300
+TXN00103,Dhokla,Gujarati,Gopal Stores,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",49.05,3,338
+TXN00104,Bhajiya,Snack,Quick Byte,Sachin,"Sachin GIDC Main Gate, Sachin Road",38.15,4,228
+TXN00105,Dosa,South Indian,Chennai Tiffin,Adajan,"Adajan Patiya, near Bhatar Cross Road",59.19,2,407
+TXN00106,Dalwala Samosa,Surat Special,Jani Locho,Adajan,"Adajan Patiya, near Bhatar Cross Road",34.91,4,235
+TXN00107,Poha,Breakfast,Indori Poha Centre,Sarthana,Sarthana Nature Park Road,38.22,3,550
+TXN00108,Khaja,Sweets,Jalebi Corner,Udhna,"Udhna Darwaja, Udhna Main Road",39.66,2,530
+TXN00109,Fafda Jalebi,Surat Special,Nylon Khaman Bhai,Katargam,"Katargam Road, opp. Katargam Bus Stand",47.33,5,101
+TXN00110,Khawsa,Surat Special,Bapa Sitaram Centre,VIP Road,"VIP Road, Vesu-Ichchhapor",49.2,4,573
+TXN00111,Idli Vada,South Indian,Chennai Tiffin,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",60.28,5,454
+TXN00112,Locho,Surat Special,Samik Khaman,Sachin,"Sachin GIDC Main Gate, Sachin Road",51.22,3,75
+TXN00113,Chinese Rolls,Chinese,Noodle House,Majura Gate,"Majura Gate, Ring Road Surat",83.76,3,271
+TXN00114,Pizza Sandwich,Fast Food,Fast Bites,Varachha,"Varachha Main Road, near Kapodra Char Rasta",108.08,5,145
+TXN00115,Masala Chai,Drinks,Shake Station,Sarthana,Sarthana Nature Park Road,29.55,3,151
+TXN00116,Shawarma,Fast Food,Fast Bites,VIP Road,"VIP Road, Vesu-Ichchhapor",84.12,4,346
+TXN00117,Maggie,Fast Food,Fusion Corner,Adajan,"Adajan Patiya, near Bhatar Cross Road",41.9,5,388
+TXN00118,Cheese Locho,Surat Special,Bapa Sitaram Centre,Bhestan,"Bhestan Cross Road, Canal Road",77.41,5,347
+TXN00119,Momo,Fast Food,College Canteen,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",92.86,4,488
+TXN00120,Ponk Vada,Surat Special,Jani Locho,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",53.9,5,544
+TXN00121,Pizza Sandwich,Fast Food,Quick Snack,Bhestan,"Bhestan Cross Road, Canal Road",125.84,2,41
+TXN00122,Momo,Fast Food,Teen Junction,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",83.55,4,176
+TXN00123,Dhokla,Gujarati,Jay Shankar Snacks,Bharthana,"Bharthana Cross Road, NH-48",42.33,5,338
+TXN00124,Rasawala Khaman,Surat Special,Bapa Sitaram Centre,Ring Road,"Ring Road, near Lal Darwaja",20.63,5,578
+TXN00125,Fafda Jalebi,Surat Special,Krishna Aloo Puri,Bhestan,"Bhestan Cross Road, Canal Road",33.26,4,474
+TXN00126,Vada Pav,Street Snack,Vada Pav Express,Majura Gate,"Majura Gate, Ring Road Surat",45.21,3,188
+TXN00127,Pizza Sandwich,Fast Food,Teen Junction,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",91.13,4,561
+TXN00128,Chinese Puff Pav,Fast Food,Hungry Point,VIP Road,"VIP Road, Vesu-Ichchhapor",70.84,4,279
+TXN00129,Aloo Puri,Surat Special,Jani Locho,Katargam,"Katargam Road, opp. Katargam Bus Stand",54.94,5,324
+TXN00130,Bhajiya,Snack,Quick Byte,Nanpura,"Nanpura Main Road, near Clock Tower",43.69,5,297
+TXN00131,Vada Pav,Street Snack,Vada Pav Express,Adajan,"Adajan Patiya, near Bhatar Cross Road",33.97,5,549
+TXN00132,Fafda Jalebi,Surat Special,Gopal Khaman Centre,Rander,"Rander Road, near Rander Bridge",55.3,4,31
+TXN00133,Sev Khamani,Surat Special,Surti Locho House,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",22.07,4,531
+TXN00134,Dhokla,Gujarati,Mahalaxmi Farsan,Majura Gate,"Majura Gate, Ring Road Surat",39.88,3,174
+TXN00135,Manchurian,Chinese,Manchurian Point,Katargam,"Katargam Road, opp. Katargam Bus Stand",112.54,3,453
+TXN00136,Dhokla,Gujarati,Jay Shankar Snacks,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",49.09,4,424
+TXN00137,Bhajiya,Snack,Quick Byte,Nanpura,"Nanpura Main Road, near Clock Tower",37.68,3,390
+TXN00138,Ghari,Sweets,Ghari Ghar,Varachha,"Varachha Main Road, near Kapodra Char Rasta",59.9,4,542
+TXN00139,Pani Puri,Chaat,Chaat Corner,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",31.1,4,233
+TXN00140,Hakka Noodles,Chinese,Dragon Corner,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",135.98,5,185
+TXN00141,Fried Rice,Chinese,Manchurian Point,Majura Gate,"Majura Gate, Ring Road Surat",110.23,4,363
+TXN00142,Dalwala Samosa,Surat Special,Ponk Market Stall,Katargam,"Katargam Road, opp. Katargam Bus Stand",28.28,5,30
+TXN00143,Collegian Bhel,Chaat,Sev Puri House,Adajan,"Adajan Patiya, near Bhatar Cross Road",67.36,3,235
+TXN00144,Idli Vada,South Indian,Idli Palace,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",45.9,4,280
+TXN00145,Idli Vada,South Indian,Idli Palace,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",42.93,5,68
+TXN00146,Aloo Puri,Surat Special,Bapa Sitaram Centre,Majura Gate,"Majura Gate, Ring Road Surat",33.71,4,180
+TXN00147,Nankhatai,Sweets,Jalebi Corner,Chowk Bazaar,"Chowk Bazaar, Old City Surat",32.62,3,404
+TXN00148,Collegian Bhel,Chaat,Bombay Bhel Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",37.53,4,381
+TXN00149,Khawsa,Surat Special,Surti Locho House,Udhna,"Udhna Darwaja, Udhna Main Road",68.53,4,222
+TXN00150,Idli Vada,South Indian,Idli Palace,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",30.7,4,567
+TXN00151,Dosa,South Indian,Sagar Idli House,Sachin,"Sachin GIDC Main Gate, Sachin Road",52.13,5,30
+TXN00152,Fafda Jalebi,Surat Special,Surti Locho House,Ring Road,"Ring Road, near Lal Darwaja",56.68,4,249
+TXN00153,Sev Khamani,Surat Special,Bapa Sitaram Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",38.15,4,190
+TXN00154,Collegian Bhel,Chaat,Raj Chaat House,Bhestan,"Bhestan Cross Road, Canal Road",64.83,5,188
+TXN00155,Soup,Others,Quick Byte,Bhestan,"Bhestan Cross Road, Canal Road",92.71,4,523
+TXN00156,Fafda Jalebi,Surat Special,Samik Khaman,Rander,"Rander Road, near Rander Bridge",47.53,5,426
+TXN00157,Thickshake,Drinks,Coco House,Bhestan,"Bhestan Cross Road, Canal Road",138.2,4,484
+TXN00158,Khaja,Sweets,Ghari Ghar,Majura Gate,"Majura Gate, Ring Road Surat",34.66,4,502
+TXN00159,Fafda Jalebi,Surat Special,Khalid Bhai Aloo Puri,Varachha,"Varachha Main Road, near Kapodra Char Rasta",51.83,4,131
+TXN00160,Undhiyu,Gujarati,Gopal Stores,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",100.21,4,32
+TXN00161,Bhel Puri,Chaat,Bombay Bhel Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",36.98,2,183
+TXN00162,Masala Chai,Drinks,A-One Cold Coco,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",17.98,4,329
+TXN00163,Masala Chai,Drinks,Coco House,Rander,"Rander Road, near Rander Bridge",25.3,5,527
+TXN00164,Ponk Vada,Surat Special,Surti Locho House,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",37.83,1,146
+TXN00165,Rasawala Khaman,Surat Special,Ponk Market Stall,Majura Gate,"Majura Gate, Ring Road Surat",39.64,4,353
+TXN00166,Burger,Fast Food,College Canteen,Chowk Bazaar,"Chowk Bazaar, Old City Surat",77.51,3,402
+TXN00167,Dhokla,Gujarati,Gopal Stores,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",47.89,4,173
+TXN00168,Cheese Locho,Surat Special,Jani Locho,Nanpura,"Nanpura Main Road, near Clock Tower",68.71,4,119
+TXN00169,Aloo Puri,Surat Special,Gopal Khaman Centre,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",47.24,4,188
+TXN00170,Bhungda Batata,Surat Special,Nylon Khaman Bhai,Sarthana,Sarthana Nature Park Road,43.8,3,65
+TXN00171,Thickshake,Drinks,Lassi Centre,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",67.83,5,201
+TXN00172,Aloo Puri,Surat Special,Original Fafda Bhai,Chowk Bazaar,"Chowk Bazaar, Old City Surat",24.49,2,147
+TXN00173,Bhajiya,Snack,Street Corner,Bhestan,"Bhestan Cross Road, Canal Road",28.48,4,407
+TXN00174,Fafda Jalebi,Surat Special,Nylon Khaman Bhai,Nanpura,"Nanpura Main Road, near Clock Tower",60.8,4,322
+TXN00175,Lassi,Drinks,Shake Station,Rander,"Rander Road, near Rander Bridge",66.6,5,196
+TXN00176,Locho,Surat Special,Ponk Market Stall,Nanpura,"Nanpura Main Road, near Clock Tower",28.34,4,468
+TXN00177,Cold Coco,Drinks,A-One Cold Coco,VIP Road,"VIP Road, Vesu-Ichchhapor",38.4,4,255
+TXN00178,Bhel Puri,Chaat,Sev Puri House,Varachha,"Varachha Main Road, near Kapodra Char Rasta",27.39,2,448
+TXN00179,Manchurian,Chinese,Noodle House,Sarthana,Sarthana Nature Park Road,111.04,3,106
+TXN00180,Sev Khamani,Surat Special,Krishna Aloo Puri,Katargam,"Katargam Road, opp. Katargam Bus Stand",37.91,5,583
+TXN00181,Pani Puri,Chaat,Raj Chaat House,Sarthana,Sarthana Nature Park Road,50.77,5,331
+TXN00182,Rasawala Khaman,Surat Special,Jani Locho,Ring Road,"Ring Road, near Lal Darwaja",41.73,4,196
+TXN00183,Chinese Rolls,Chinese,Chinese Express,Chowk Bazaar,"Chowk Bazaar, Old City Surat",68.54,4,102
+TXN00184,Shawarma,Fast Food,Hungry Point,Sachin,"Sachin GIDC Main Gate, Sachin Road",102.67,4,590
+TXN00185,Dalwala Samosa,Surat Special,Surti Locho House,Katargam,"Katargam Road, opp. Katargam Bus Stand",16.75,4,259
+TXN00186,Lassi,Drinks,Shake Station,Sachin,"Sachin GIDC Main Gate, Sachin Road",64.01,3,87
+TXN00187,Pizza Sandwich,Fast Food,College Canteen,Adajan,"Adajan Patiya, near Bhatar Cross Road",120.25,5,238
+TXN00188,Patra,Gujarati,Shah Farsan Mart,Adajan,"Adajan Patiya, near Bhatar Cross Road",40.62,3,471
+TXN00189,Ponk Vada,Surat Special,Surti Locho House,Rander,"Rander Road, near Rander Bridge",37.01,4,340
+TXN00190,Fafda Jalebi,Surat Special,Original Fafda Bhai,Citylight,"Citylight Road, near Citylight Circle",33.87,4,41
+TXN00191,Rasawala Khaman,Surat Special,Nylon Khaman Bhai,Pal,"Pal Gam, Pal-Bhatha Road",43.86,5,266
+TXN00192,Momo,Fast Food,College Canteen,Ring Road,"Ring Road, near Lal Darwaja",119.47,5,393
+TXN00193,Dosa,South Indian,Sagar Idli House,Varachha,"Varachha Main Road, near Kapodra Char Rasta",97.01,2,435
+TXN00194,Masala Chai,Drinks,Cold Point,VIP Road,"VIP Road, Vesu-Ichchhapor",22.17,4,529
+TXN00195,Pani Puri,Chaat,Sev Puri House,Katargam,"Katargam Road, opp. Katargam Bus Stand",31.08,3,143
+TXN00196,Pani Puri,Chaat,Bombay Bhel Centre,Chowk Bazaar,"Chowk Bazaar, Old City Surat",41.43,3,478
+TXN00197,Undhiyu,Gujarati,Gopal Stores,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",127.64,4,225
+TXN00198,Momo,Fast Food,College Canteen,VIP Road,"VIP Road, Vesu-Ichchhapor",114.36,4,371
+TXN00199,Momo,Fast Food,Quick Snack,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",64.6,5,71
+TXN00200,Frankie,Fast Food,Fast Bites,Udhna,"Udhna Darwaja, Udhna Main Road",93.96,4,491
+TXN00201,Lassi,Drinks,Coco House,Udhna,"Udhna Darwaja, Udhna Main Road",69.5,3,102
+TXN00202,Rasawala Khaman,Surat Special,Surti Locho House,Majura Gate,"Majura Gate, Ring Road Surat",20.69,3,495
+TXN00203,Locho,Surat Special,Jani Locho,Bharthana,"Bharthana Cross Road, NH-48",45.06,5,282
+TXN00204,Momo,Fast Food,Quick Snack,Varachha,"Varachha Main Road, near Kapodra Char Rasta",92.45,3,365
+TXN00205,Nankhatai,Sweets,Ghari Ghar,Bharthana,"Bharthana Cross Road, NH-48",22.94,5,54
+TXN00206,Aloo Puri,Surat Special,Surti Locho House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",24.87,4,566
+TXN00207,Rasawala Khaman,Surat Special,Jani Locho,Majura Gate,"Majura Gate, Ring Road Surat",22.4,5,157
+TXN00208,Thickshake,Drinks,Chai Sutta Bar,Chowk Bazaar,"Chowk Bazaar, Old City Surat",138.85,3,476
+TXN00209,Aloo Puri,Surat Special,Bapa Sitaram Centre,Udhna,"Udhna Darwaja, Udhna Main Road",46.01,3,546
+TXN00210,Locho,Surat Special,Bapa Sitaram Centre,Ring Road,"Ring Road, near Lal Darwaja",41.09,3,282
+TXN00211,Patra,Gujarati,Mahalaxmi Farsan,Majura Gate,"Majura Gate, Ring Road Surat",40.06,3,178
+TXN00212,Cold Coco,Drinks,Lassi Centre,Bhestan,"Bhestan Cross Road, Canal Road",45.16,3,109
+TXN00213,Lassi,Drinks,Lassi Centre,Citylight,"Citylight Road, near Citylight Circle",60.9,4,581
+TXN00214,Fafda Jalebi,Surat Special,Surti Locho House,Pal,"Pal Gam, Pal-Bhatha Road",54.61,4,449
+TXN00215,Ghari,Sweets,Mithai Wala,Udhna,"Udhna Darwaja, Udhna Main Road",97.95,5,512
+TXN00216,Fafda Jalebi,Surat Special,Samik Khaman,Sarthana,Sarthana Nature Park Road,63.1,5,539
+TXN00217,Dhokla,Gujarati,Gopal Stores,Katargam,"Katargam Road, opp. Katargam Bus Stand",32.56,5,500
+TXN00218,Jalebi,Sweets,Ghari Ghar,Sarthana,Sarthana Nature Park Road,26.46,1,271
+TXN00219,Lassi,Drinks,A-One Cold Coco,Chowk Bazaar,"Chowk Bazaar, Old City Surat",39.94,2,193
+TXN00220,Bread Pakoda,Fast Food,Fusion Corner,Pal,"Pal Gam, Pal-Bhatha Road",30.63,4,337
+TXN00221,Lassi,Drinks,Shake Station,Rander,"Rander Road, near Rander Bridge",46.23,4,256
+TXN00222,Khichyu,Gujarati,Rangoli Gujarati Swaad,Bhestan,"Bhestan Cross Road, Canal Road",31.83,4,50
+TXN00223,Rasawala Khaman,Surat Special,Khalid Bhai Aloo Puri,Nanpura,"Nanpura Main Road, near Clock Tower",48.66,5,422
+TXN00224,Bhel Puri,Chaat,Raj Chaat House,Bhestan,"Bhestan Cross Road, Canal Road",45.22,2,126
+TXN00225,Dalwala Samosa,Surat Special,Bapa Sitaram Centre,Nanpura,"Nanpura Main Road, near Clock Tower",15.96,5,313
+TXN00226,Fafda Jalebi,Surat Special,Gopal Khaman Centre,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",56.37,5,229
+TXN00227,Hakka Noodles,Chinese,Manchurian Point,Pal,"Pal Gam, Pal-Bhatha Road",140.05,4,202
+TXN00228,Poha,Breakfast,Indori Poha Centre,Ring Road,"Ring Road, near Lal Darwaja",42.12,4,130
+TXN00229,Momo,Fast Food,Teen Junction,Sachin,"Sachin GIDC Main Gate, Sachin Road",52.66,4,414
+TXN00230,Masala Chai,Drinks,Coco House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",11.43,1,177
+TXN00231,Maggie,Fast Food,Fast Bites,Sachin,"Sachin GIDC Main Gate, Sachin Road",67.72,5,465
+TXN00232,Collegian Bhel,Chaat,Pani Puri Wala,Majura Gate,"Majura Gate, Ring Road Surat",56.45,3,520
+TXN00233,Khichyu,Gujarati,Rangoli Gujarati Swaad,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",39.81,4,349
+TXN00234,Collegian Bhel,Chaat,Chaat Corner,Nanpura,"Nanpura Main Road, near Clock Tower",65.96,5,389
+TXN00235,Cheese Locho,Surat Special,Bapa Sitaram Centre,Bhestan,"Bhestan Cross Road, Canal Road",66.69,2,411
+TXN00236,Undhiyu,Gujarati,Mahalaxmi Farsan,Rander,"Rander Road, near Rander Bridge",157.27,4,219
+TXN00237,Idli Vada,South Indian,Idli Palace,VIP Road,"VIP Road, Vesu-Ichchhapor",61.95,4,517
+TXN00238,Aloo Puri,Surat Special,Samik Khaman,Katargam,"Katargam Road, opp. Katargam Bus Stand",39.44,5,317
+TXN00239,Lassi,Drinks,Coco House,Katargam,"Katargam Road, opp. Katargam Bus Stand",32.19,3,431
+TXN00240,Locho,Surat Special,Ponk Market Stall,Bhestan,"Bhestan Cross Road, Canal Road",38.16,4,443
+TXN00241,Manchurian,Chinese,Dragon Corner,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",114.08,4,142
+TXN00242,Fried Rice,Chinese,Chinese Express,Adajan,"Adajan Patiya, near Bhatar Cross Road",133.44,5,526
+TXN00243,Dosa,South Indian,Sagar Idli House,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",88.08,4,331
+TXN00244,Bhel Puri,Chaat,Chaat Corner,Sachin,"Sachin GIDC Main Gate, Sachin Road",26.35,3,264
+TXN00245,Aloo Puri,Surat Special,Bapa Sitaram Centre,Chowk Bazaar,"Chowk Bazaar, Old City Surat",24.32,5,465
+TXN00246,Chinese Rolls,Chinese,Manchurian Point,VIP Road,"VIP Road, Vesu-Ichchhapor",84.19,3,73
+TXN00247,Vada Pav,Street Snack,Mumbai Dabeli,Chowk Bazaar,"Chowk Bazaar, Old City Surat",36.27,4,544
+TXN00248,Hakka Noodles,Chinese,Manchurian Point,Ring Road,"Ring Road, near Lal Darwaja",122.0,5,396
+TXN00249,Hakka Noodles,Chinese,Manchurian Point,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",74.48,4,158
+TXN00250,Bread Pakoda,Fast Food,Teen Junction,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",55.26,3,512
+TXN00251,Idli Vada,South Indian,Idli Palace,Nanpura,"Nanpura Main Road, near Clock Tower",38.16,4,331
+TXN00252,Bhel Puri,Chaat,Pani Puri Wala,Sarthana,Sarthana Nature Park Road,29.7,4,42
+TXN00253,Bread Pakoda,Fast Food,Quick Snack,Bhestan,"Bhestan Cross Road, Canal Road",40.97,5,343
+TXN00254,Dhokla,Gujarati,Mahalaxmi Farsan,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",20.33,5,466
+TXN00255,Locho,Surat Special,Krishna Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",54.47,4,240
+TXN00256,Patra,Gujarati,Shah Farsan Mart,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",37.89,4,49
+TXN00257,Manchurian,Chinese,Noodle House,Nanpura,"Nanpura Main Road, near Clock Tower",77.38,3,498
+TXN00258,Cold Coco,Drinks,A-One Cold Coco,Sachin,"Sachin GIDC Main Gate, Sachin Road",31.45,3,217
+TXN00259,Khichyu,Gujarati,Jay Shankar Snacks,Chowk Bazaar,"Chowk Bazaar, Old City Surat",32.07,5,250
+TXN00260,Rasawala Khaman,Surat Special,Krishna Aloo Puri,Bharthana,"Bharthana Cross Road, NH-48",21.95,4,84
+TXN00261,Nankhatai,Sweets,Jalebi Corner,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",16.32,4,188
+TXN00262,Idda,Surat Special,Khalid Bhai Aloo Puri,Ring Road,"Ring Road, near Lal Darwaja",39.09,3,138
+TXN00263,Sev Khamani,Surat Special,Original Fafda Bhai,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",41.23,5,48
+TXN00264,Bhajiya,Snack,Mixed Food Stall,Citylight,"Citylight Road, near Citylight Circle",25.9,3,212
+TXN00265,Shawarma,Fast Food,Fast Bites,Varachha,"Varachha Main Road, near Kapodra Char Rasta",117.14,2,505
+TXN00266,Jalebi,Sweets,Mithai Wala,Majura Gate,"Majura Gate, Ring Road Surat",42.01,3,190
+TXN00267,Cold Coco,Drinks,Chai Sutta Bar,Pal,"Pal Gam, Pal-Bhatha Road",61.81,5,428
+TXN00268,Ghari,Sweets,Mithai Wala,Udhna,"Udhna Darwaja, Udhna Main Road",107.18,4,166
+TXN00269,Pani Puri,Chaat,Sev Puri House,Citylight,"Citylight Road, near Citylight Circle",35.53,4,79
+TXN00270,Idli Vada,South Indian,Chennai Tiffin,Adajan,"Adajan Patiya, near Bhatar Cross Road",58.01,4,592
+TXN00271,Pizza Sandwich,Fast Food,Fast Bites,Ring Road,"Ring Road, near Lal Darwaja",136.75,3,378
+TXN00272,Pizza Sandwich,Fast Food,Quick Snack,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",132.24,4,290
+TXN00273,Chinese Puff Pav,Fast Food,College Canteen,Rander,"Rander Road, near Rander Bridge",77.87,2,324
+TXN00274,Dosa,South Indian,Dosa Corner,VIP Road,"VIP Road, Vesu-Ichchhapor",80.58,4,211
+TXN00275,Bhajiya,Snack,Mixed Food Stall,Bharthana,"Bharthana Cross Road, NH-48",50.06,4,577
+TXN00276,Collegian Bhel,Chaat,Bombay Bhel Centre,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",41.29,3,192
+TXN00277,Maggie,Fast Food,Fast Bites,Bharthana,"Bharthana Cross Road, NH-48",56.32,4,234
+TXN00278,Lassi,Drinks,Lassi Centre,Udhna,"Udhna Darwaja, Udhna Main Road",37.82,5,279
+TXN00279,Ghari,Sweets,Ghari Ghar,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",67.67,3,548
+TXN00280,Maggie,Fast Food,Fast Bites,Udhna,"Udhna Darwaja, Udhna Main Road",83.95,4,501
+TXN00281,Momo,Fast Food,Teen Junction,Majura Gate,"Majura Gate, Ring Road Surat",53.66,4,171
+TXN00282,Pani Puri,Chaat,Bombay Bhel Centre,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",59.39,3,334
+TXN00283,Bhel Puri,Chaat,Pani Puri Wala,Ring Road,"Ring Road, near Lal Darwaja",49.3,4,474
+TXN00284,Rasawala Khaman,Surat Special,Khalid Bhai Aloo Puri,Bhestan,"Bhestan Cross Road, Canal Road",24.54,4,519
+TXN00285,Khichyu,Gujarati,Mahalaxmi Farsan,Sarthana,Sarthana Nature Park Road,35.7,3,383
+TXN00286,Aloo Puri,Surat Special,Ponk Market Stall,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",51.67,4,523
+TXN00287,Ragda Pattice,Chaat,Bombay Bhel Centre,Udhna,"Udhna Darwaja, Udhna Main Road",49.39,3,543
+TXN00288,Ponk Vada,Surat Special,Ponk Market Stall,Citylight,"Citylight Road, near Citylight Circle",56.76,4,464
+TXN00289,Idli Vada,South Indian,South Indian Express,Sarthana,Sarthana Nature Park Road,32.49,4,272
+TXN00290,Bhungda Batata,Surat Special,Gopal Khaman Centre,Pal,"Pal Gam, Pal-Bhatha Road",46.16,4,97
+TXN00291,Aloo Puri,Surat Special,Jani Locho,Bharthana,"Bharthana Cross Road, NH-48",40.78,4,242
+TXN00292,Aloo Puri,Surat Special,Samik Khaman,Majura Gate,"Majura Gate, Ring Road Surat",26.46,4,410
+TXN00293,Pizza Sandwich,Fast Food,Fast Bites,Bhestan,"Bhestan Cross Road, Canal Road",127.57,4,95
+TXN00294,Pani Puri,Chaat,Chaat Corner,Adajan,"Adajan Patiya, near Bhatar Cross Road",46.16,4,465
+TXN00295,Sev Khamani,Surat Special,Krishna Aloo Puri,VIP Road,"VIP Road, Vesu-Ichchhapor",33.23,3,297
+TXN00296,Bhajiya,Snack,Mixed Food Stall,Nanpura,"Nanpura Main Road, near Clock Tower",43.1,4,596
+TXN00297,Frankie,Fast Food,College Canteen,Bhestan,"Bhestan Cross Road, Canal Road",87.31,3,497
+TXN00298,Cheese Locho,Surat Special,Bapa Sitaram Centre,Udhna,"Udhna Darwaja, Udhna Main Road",52.67,5,288
+TXN00299,Masala Chai,Drinks,Coco House,VIP Road,"VIP Road, Vesu-Ichchhapor",29.67,3,158
+TXN00300,Rasawala Khaman,Surat Special,Surti Locho House,Sachin,"Sachin GIDC Main Gate, Sachin Road",41.98,5,289
+TXN00301,Khawsa,Surat Special,Samik Khaman,Udhna,"Udhna Darwaja, Udhna Main Road",64.27,3,45
+TXN00302,Ponk Vada,Surat Special,Gopal Khaman Centre,Varachha,"Varachha Main Road, near Kapodra Char Rasta",34.9,4,191
+TXN00303,Ponk Vada,Surat Special,Samik Khaman,Rander,"Rander Road, near Rander Bridge",69.19,4,566
+TXN00304,Masala Chai,Drinks,Cold Point,Adajan,"Adajan Patiya, near Bhatar Cross Road",10.59,5,411
+TXN00305,Undhiyu,Gujarati,Gopal Stores,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",102.49,5,401
+TXN00306,Hakka Noodles,Chinese,Chinese Express,Udhna,"Udhna Darwaja, Udhna Main Road",69.97,4,406
+TXN00307,Bhajiya,Snack,Street Corner,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",52.87,4,255
+TXN00308,Dhokla,Gujarati,Jay Shankar Snacks,Adajan,"Adajan Patiya, near Bhatar Cross Road",30.06,3,306
+TXN00309,Maggie,Fast Food,Teen Junction,Varachha,"Varachha Main Road, near Kapodra Char Rasta",65.21,5,336
+TXN00310,Dalwala Samosa,Surat Special,Bapa Sitaram Centre,Majura Gate,"Majura Gate, Ring Road Surat",33.72,4,205
+TXN00311,Vada Pav,Street Snack,Vada Pav Express,Pal,"Pal Gam, Pal-Bhatha Road",44.19,5,318
+TXN00312,Khawsa,Surat Special,Bapa Sitaram Centre,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",43.0,5,185
+TXN00313,Aloo Puri,Surat Special,Gopal Khaman Centre,Majura Gate,"Majura Gate, Ring Road Surat",26.69,5,30
+TXN00314,Fried Rice,Chinese,Manchurian Point,Sachin,"Sachin GIDC Main Gate, Sachin Road",85.13,4,545
+TXN00315,Burger,Fast Food,College Canteen,Majura Gate,"Majura Gate, Ring Road Surat",92.43,2,342
+TXN00316,Cold Coco,Drinks,Lassi Centre,Bharthana,"Bharthana Cross Road, NH-48",76.92,5,580
+TXN00317,Poha,Breakfast,Breakfast Corner,Bhestan,"Bhestan Cross Road, Canal Road",21.77,5,144
+TXN00318,Locho,Surat Special,Samik Khaman,Varachha,"Varachha Main Road, near Kapodra Char Rasta",48.48,4,383
+TXN00319,Locho,Surat Special,Samik Khaman,Bharthana,"Bharthana Cross Road, NH-48",32.94,4,576
+TXN00320,Dalwala Samosa,Surat Special,Jani Locho,Ring Road,"Ring Road, near Lal Darwaja",15.45,4,299
+TXN00321,Patra,Gujarati,Mahalaxmi Farsan,Udhna,"Udhna Darwaja, Udhna Main Road",35.23,5,455
+TXN00322,Ghari,Sweets,Ghari Ghar,Ring Road,"Ring Road, near Lal Darwaja",107.16,5,92
+TXN00323,Lassi,Drinks,Coco House,Bhestan,"Bhestan Cross Road, Canal Road",61.41,4,427
+TXN00324,Idli Vada,South Indian,Chennai Tiffin,Udhna,"Udhna Darwaja, Udhna Main Road",51.63,3,315
+TXN00325,Fried Rice,Chinese,Noodle House,Bhestan,"Bhestan Cross Road, Canal Road",111.05,3,232
+TXN00326,Jalebi,Sweets,Ghari Ghar,Adajan,"Adajan Patiya, near Bhatar Cross Road",29.0,4,97
+TXN00327,Patra,Gujarati,Shah Farsan Mart,Sachin,"Sachin GIDC Main Gate, Sachin Road",48.37,4,156
+TXN00328,Nankhatai,Sweets,Ghari Ghar,Citylight,"Citylight Road, near Citylight Circle",35.95,3,297
+TXN00329,Vada Pav,Street Snack,Kolhapuri Corner,Adajan,"Adajan Patiya, near Bhatar Cross Road",49.86,5,354
+TXN00330,Fafda Jalebi,Surat Special,Jani Locho,Citylight,"Citylight Road, near Citylight Circle",38.81,4,230
+TXN00331,Pani Puri,Chaat,Chaat Corner,Bhestan,"Bhestan Cross Road, Canal Road",56.06,2,509
+TXN00332,Khaja,Sweets,Jalebi Corner,Varachha,"Varachha Main Road, near Kapodra Char Rasta",40.7,4,361
+TXN00333,Aloo Puri,Surat Special,Ponk Market Stall,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",33.63,3,435
+TXN00334,Rasawala Khaman,Surat Special,Surti Locho House,Sachin,"Sachin GIDC Main Gate, Sachin Road",38.94,4,208
+TXN00335,Khawsa,Surat Special,Gopal Khaman Centre,Rander,"Rander Road, near Rander Bridge",50.49,3,435
+TXN00336,Aloo Puri,Surat Special,Krishna Aloo Puri,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",46.09,5,191
+TXN00337,Chinese Puff Pav,Fast Food,Hungry Point,Bhestan,"Bhestan Cross Road, Canal Road",56.14,4,243
+TXN00338,Ghari,Sweets,Ghari Ghar,VIP Road,"VIP Road, Vesu-Ichchhapor",43.18,4,312
+TXN00339,Ragda Pattice,Chaat,Pani Puri Wala,Sachin,"Sachin GIDC Main Gate, Sachin Road",41.07,5,122
+TXN00340,Rasawala Khaman,Surat Special,Khalid Bhai Aloo Puri,Chowk Bazaar,"Chowk Bazaar, Old City Surat",38.68,4,461
+TXN00341,Collegian Bhel,Chaat,Chaat Corner,Chowk Bazaar,"Chowk Bazaar, Old City Surat",38.28,4,78
+TXN00342,Ragda Pattice,Chaat,Raj Chaat House,Bharthana,"Bharthana Cross Road, NH-48",38.76,2,370
+TXN00343,Locho,Surat Special,Original Fafda Bhai,Pal,"Pal Gam, Pal-Bhatha Road",35.27,5,373
+TXN00344,Vada Pav,Street Snack,Vada Pav Express,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",38.51,3,212
+TXN00345,Poha,Breakfast,Breakfast Corner,Bhestan,"Bhestan Cross Road, Canal Road",34.81,4,362
+TXN00346,Masala Chai,Drinks,A-One Cold Coco,Bharthana,"Bharthana Cross Road, NH-48",17.89,4,361
+TXN00347,Masala Chai,Drinks,A-One Cold Coco,Sachin,"Sachin GIDC Main Gate, Sachin Road",24.28,4,269
+TXN00348,Khawsa,Surat Special,Original Fafda Bhai,Varachha,"Varachha Main Road, near Kapodra Char Rasta",68.2,5,549
+TXN00349,Bhel Puri,Chaat,Sev Puri House,Bharthana,"Bharthana Cross Road, NH-48",45.74,2,353
+TXN00350,Masala Chai,Drinks,Lassi Centre,Varachha,"Varachha Main Road, near Kapodra Char Rasta",17.38,3,441
+TXN00351,Collegian Bhel,Chaat,Chaat Corner,Sachin,"Sachin GIDC Main Gate, Sachin Road",66.01,4,70
+TXN00352,Chinese Puff Pav,Fast Food,Fast Bites,Sarthana,Sarthana Nature Park Road,80.11,4,479
+TXN00353,Lassi,Drinks,Coco House,Ring Road,"Ring Road, near Lal Darwaja",59.93,4,592
+TXN00354,Locho,Surat Special,Ponk Market Stall,Bhestan,"Bhestan Cross Road, Canal Road",30.4,3,483
+TXN00355,Khawsa,Surat Special,Samik Khaman,Katargam,"Katargam Road, opp. Katargam Bus Stand",63.16,5,287
+TXN00356,Lassi,Drinks,Cold Point,Pal,"Pal Gam, Pal-Bhatha Road",51.1,3,340
+TXN00357,Aloo Puri,Surat Special,Original Fafda Bhai,Chowk Bazaar,"Chowk Bazaar, Old City Surat",56.41,5,156
+TXN00358,Bhungda Batata,Surat Special,Surti Locho House,Udhna,"Udhna Darwaja, Udhna Main Road",40.77,4,458
+TXN00359,Manchurian,Chinese,Dragon Corner,Bhestan,"Bhestan Cross Road, Canal Road",128.94,4,393
+TXN00360,Khichyu,Gujarati,Gopal Stores,Katargam,"Katargam Road, opp. Katargam Bus Stand",33.5,4,70
+TXN00361,Bhel Puri,Chaat,Pani Puri Wala,Sachin,"Sachin GIDC Main Gate, Sachin Road",39.55,4,147
+TXN00362,Lassi,Drinks,Lassi Centre,Rander,"Rander Road, near Rander Bridge",64.42,4,469
+TXN00363,Dabeli,Street Snack,Kolhapuri Corner,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",24.28,5,222
+TXN00364,Ponk Vada,Surat Special,Jani Locho,Majura Gate,"Majura Gate, Ring Road Surat",43.59,4,448
+TXN00365,Manchurian,Chinese,Manchurian Point,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",65.74,4,354
+TXN00366,Bhel Puri,Chaat,Bombay Bhel Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",46.04,4,515
+TXN00367,Fried Rice,Chinese,Manchurian Point,Varachha,"Varachha Main Road, near Kapodra Char Rasta",121.94,3,405
+TXN00368,Dosa,South Indian,Dosa Corner,Adajan,"Adajan Patiya, near Bhatar Cross Road",59.51,2,459
+TXN00369,Cheese Locho,Surat Special,Original Fafda Bhai,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",55.82,4,154
+TXN00370,Khawsa,Surat Special,Surti Locho House,Majura Gate,"Majura Gate, Ring Road Surat",41.57,5,154
+TXN00371,Rasawala Khaman,Surat Special,Original Fafda Bhai,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",31.24,4,230
+TXN00372,Aloo Puri,Surat Special,Jani Locho,Pal,"Pal Gam, Pal-Bhatha Road",21.24,5,307
+TXN00373,Rasawala Khaman,Surat Special,Surti Locho House,Rander,"Rander Road, near Rander Bridge",24.62,4,394
+TXN00374,Cold Coco,Drinks,Coco House,Ring Road,"Ring Road, near Lal Darwaja",45.12,3,592
+TXN00375,Khawsa,Surat Special,Surti Locho House,Pal,"Pal Gam, Pal-Bhatha Road",43.7,4,329
+TXN00376,Dhokla,Gujarati,Jay Shankar Snacks,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",30.42,4,309
+TXN00377,Bread Pakoda,Fast Food,Teen Junction,Adajan,"Adajan Patiya, near Bhatar Cross Road",45.05,4,464
+TXN00378,Aloo Puri,Surat Special,Krishna Aloo Puri,Pal,"Pal Gam, Pal-Bhatha Road",55.21,4,194
+TXN00379,Pizza Sandwich,Fast Food,Teen Junction,Sarthana,Sarthana Nature Park Road,73.32,5,193
+TXN00380,Idli Vada,South Indian,Dosa Corner,Ring Road,"Ring Road, near Lal Darwaja",66.38,5,588
+TXN00381,Sev Khamani,Surat Special,Samik Khaman,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",23.92,5,505
+TXN00382,Cold Coco,Drinks,Cold Point,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",64.04,4,553
+TXN00383,Masala Chai,Drinks,Cold Point,Udhna,"Udhna Darwaja, Udhna Main Road",28.98,4,257
+TXN00384,Shawarma,Fast Food,Fusion Corner,Udhna,"Udhna Darwaja, Udhna Main Road",100.32,4,428
+TXN00385,Jalebi,Sweets,Jalebi Corner,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",34.77,4,111
+TXN00386,Maggie,Fast Food,Quick Snack,Ring Road,"Ring Road, near Lal Darwaja",88.4,4,540
+TXN00387,Idli Vada,South Indian,South Indian Express,Bhestan,"Bhestan Cross Road, Canal Road",30.13,4,176
+TXN00388,Locho,Surat Special,Krishna Aloo Puri,Udhna,"Udhna Darwaja, Udhna Main Road",40.69,4,523
+TXN00389,Jalebi,Sweets,Surti Pedha House,Citylight,"Citylight Road, near Citylight Circle",34.31,4,595
+TXN00390,Pizza Sandwich,Fast Food,Fast Bites,Nanpura,"Nanpura Main Road, near Clock Tower",116.93,4,233
+TXN00391,Idda,Surat Special,Ponk Market Stall,Katargam,"Katargam Road, opp. Katargam Bus Stand",28.36,3,86
+TXN00392,Poha,Breakfast,Breakfast Corner,Majura Gate,"Majura Gate, Ring Road Surat",49.93,4,142
+TXN00393,Bhel Puri,Chaat,Pani Puri Wala,Sachin,"Sachin GIDC Main Gate, Sachin Road",43.45,5,30
+TXN00394,Frankie,Fast Food,Teen Junction,Majura Gate,"Majura Gate, Ring Road Surat",50.4,5,217
+TXN00395,Pani Puri,Chaat,Raj Chaat House,Bhestan,"Bhestan Cross Road, Canal Road",55.38,4,133
+TXN00396,Chinese Rolls,Chinese,Chinese Express,Bhestan,"Bhestan Cross Road, Canal Road",55.44,4,443
+TXN00397,Chinese Puff Pav,Fast Food,Fusion Corner,Udhna,"Udhna Darwaja, Udhna Main Road",60.93,3,217
+TXN00398,Vada Pav,Street Snack,Vada Pav Express,Chowk Bazaar,"Chowk Bazaar, Old City Surat",40.93,1,112
+TXN00399,Jalebi,Sweets,Jalebi Corner,Udhna,"Udhna Darwaja, Udhna Main Road",40.45,3,191
+TXN00400,Khaja,Sweets,Jalebi Corner,Nanpura,"Nanpura Main Road, near Clock Tower",48.28,2,479
+TXN00401,Rasawala Khaman,Surat Special,Nylon Khaman Bhai,Chowk Bazaar,"Chowk Bazaar, Old City Surat",28.86,4,324
+TXN00402,Dosa,South Indian,Dosa Corner,Adajan,"Adajan Patiya, near Bhatar Cross Road",51.54,4,350
+TXN00403,Collegian Bhel,Chaat,Raj Chaat House,Pal,"Pal Gam, Pal-Bhatha Road",38.77,2,432
+TXN00404,Burger,Fast Food,Hungry Point,Ring Road,"Ring Road, near Lal Darwaja",128.37,3,212
+TXN00405,Dhokla,Gujarati,Shah Farsan Mart,Nanpura,"Nanpura Main Road, near Clock Tower",44.64,4,189
+TXN00406,Momo,Fast Food,College Canteen,VIP Road,"VIP Road, Vesu-Ichchhapor",82.42,3,82
+TXN00407,Bhel Puri,Chaat,Chaat Corner,Majura Gate,"Majura Gate, Ring Road Surat",28.57,5,495
+TXN00408,Aloo Puri,Surat Special,Gopal Khaman Centre,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",26.34,5,383
+TXN00409,Dosa,South Indian,Sagar Idli House,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",102.41,3,270
+TXN00410,Rasawala Khaman,Surat Special,Samik Khaman,VIP Road,"VIP Road, Vesu-Ichchhapor",41.21,3,419
+TXN00411,Dhokla,Gujarati,Jay Shankar Snacks,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",42.23,4,166
+TXN00412,Fried Rice,Chinese,Noodle House,Katargam,"Katargam Road, opp. Katargam Bus Stand",111.46,5,170
+TXN00413,Fried Rice,Chinese,Dragon Corner,Ring Road,"Ring Road, near Lal Darwaja",93.96,5,450
+TXN00414,Khichyu,Gujarati,Shah Farsan Mart,Pal,"Pal Gam, Pal-Bhatha Road",21.27,4,204
+TXN00415,Masala Chai,Drinks,A-One Cold Coco,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",13.66,3,552
+TXN00416,Dabeli,Street Snack,Street Bites,Pal,"Pal Gam, Pal-Bhatha Road",41.08,3,562
+TXN00417,Idli Vada,South Indian,Dosa Corner,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",55.37,5,130
+TXN00418,Dhokla,Gujarati,Jay Shankar Snacks,Citylight,"Citylight Road, near Citylight Circle",45.97,4,525
+TXN00419,Thickshake,Drinks,Chai Sutta Bar,VIP Road,"VIP Road, Vesu-Ichchhapor",129.37,1,484
+TXN00420,Khaja,Sweets,Ghari Ghar,Bhestan,"Bhestan Cross Road, Canal Road",36.66,5,60
+TXN00421,Maggie,Fast Food,Hungry Point,Katargam,"Katargam Road, opp. Katargam Bus Stand",79.44,4,129
+TXN00422,Maggie,Fast Food,Teen Junction,Chowk Bazaar,"Chowk Bazaar, Old City Surat",42.16,4,292
+TXN00423,Rasawala Khaman,Surat Special,Bapa Sitaram Centre,Rander,"Rander Road, near Rander Bridge",42.11,5,178
+TXN00424,Collegian Bhel,Chaat,Raj Chaat House,Sachin,"Sachin GIDC Main Gate, Sachin Road",65.61,3,256
+TXN00425,Khawsa,Surat Special,Ponk Market Stall,Chowk Bazaar,"Chowk Bazaar, Old City Surat",62.93,5,594
+TXN00426,Patra,Gujarati,Rangoli Gujarati Swaad,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",49.08,3,131
+TXN00427,Dabeli,Street Snack,Mumbai Dabeli,Katargam,"Katargam Road, opp. Katargam Bus Stand",41.28,5,416
+TXN00428,Momo,Fast Food,College Canteen,Majura Gate,"Majura Gate, Ring Road Surat",87.17,4,565
+TXN00429,Pani Puri,Chaat,Raj Chaat House,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",58.9,4,259
+TXN00430,Rasawala Khaman,Surat Special,Jani Locho,Varachha,"Varachha Main Road, near Kapodra Char Rasta",33.65,4,494
+TXN00431,Sev Khamani,Surat Special,Original Fafda Bhai,Sachin,"Sachin GIDC Main Gate, Sachin Road",45.71,4,204
+TXN00432,Khaja,Sweets,Surti Pedha House,Bhestan,"Bhestan Cross Road, Canal Road",27.27,4,530
+TXN00433,Masala Chai,Drinks,Shake Station,Varachha,"Varachha Main Road, near Kapodra Char Rasta",14.47,4,41
+TXN00434,Rasawala Khaman,Surat Special,Surti Locho House,Citylight,"Citylight Road, near Citylight Circle",39.39,5,336
+TXN00435,Rasawala Khaman,Surat Special,Nylon Khaman Bhai,Bhestan,"Bhestan Cross Road, Canal Road",43.5,5,485
+TXN00436,Ghari,Sweets,Surti Pedha House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",52.19,5,518
+TXN00437,Khawsa,Surat Special,Bapa Sitaram Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",49.36,5,500
+TXN00438,Pizza Sandwich,Fast Food,Fast Bites,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",112.4,5,463
+TXN00439,Ghari,Sweets,Mithai Wala,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",84.9,5,558
+TXN00440,Khawsa,Surat Special,Gopal Khaman Centre,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",35.63,4,423
+TXN00441,Rasawala Khaman,Surat Special,Krishna Aloo Puri,Chowk Bazaar,"Chowk Bazaar, Old City Surat",24.41,5,389
+TXN00442,Soup,Others,Quick Byte,Rander,"Rander Road, near Rander Bridge",49.83,4,78
+TXN00443,Bhel Puri,Chaat,Chaat Corner,Majura Gate,"Majura Gate, Ring Road Surat",33.43,4,598
+TXN00444,Bhel Puri,Chaat,Raj Chaat House,Majura Gate,"Majura Gate, Ring Road Surat",42.25,4,34
+TXN00445,Pizza Sandwich,Fast Food,Quick Snack,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",80.72,2,451
+TXN00446,Manchurian,Chinese,Manchurian Point,Katargam,"Katargam Road, opp. Katargam Bus Stand",88.34,5,587
+TXN00447,Soup,Others,Street Corner,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",56.48,5,239
+TXN00448,Khaja,Sweets,Surti Pedha House,Bharthana,"Bharthana Cross Road, NH-48",27.21,4,32
+TXN00449,Bhel Puri,Chaat,Sev Puri House,Udhna,"Udhna Darwaja, Udhna Main Road",37.03,5,190
+TXN00450,Rasawala Khaman,Surat Special,Bapa Sitaram Centre,Pal,"Pal Gam, Pal-Bhatha Road",45.61,4,301
+TXN00451,Frankie,Fast Food,Fusion Corner,Rander,"Rander Road, near Rander Bridge",84.88,4,119
+TXN00452,Patra,Gujarati,Gopal Stores,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",41.06,5,340
+TXN00453,Vada Pav,Street Snack,Mumbai Dabeli,Udhna,"Udhna Darwaja, Udhna Main Road",20.39,1,154
+TXN00454,Dosa,South Indian,Sagar Idli House,Katargam,"Katargam Road, opp. Katargam Bus Stand",117.21,4,479
+TXN00455,Rasawala Khaman,Surat Special,Gopal Khaman Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",31.78,5,507
+TXN00456,Collegian Bhel,Chaat,Raj Chaat House,Rander,"Rander Road, near Rander Bridge",48.33,5,122
+TXN00457,Aloo Puri,Surat Special,Ponk Market Stall,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",53.42,5,541
+TXN00458,Ragda Pattice,Chaat,Pani Puri Wala,Nanpura,"Nanpura Main Road, near Clock Tower",31.84,5,351
+TXN00459,Khawsa,Surat Special,Samik Khaman,Sachin,"Sachin GIDC Main Gate, Sachin Road",47.15,2,480
+TXN00460,Sev Khamani,Surat Special,Original Fafda Bhai,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",47.04,3,276
+TXN00461,Sev Khamani,Surat Special,Krishna Aloo Puri,Katargam,"Katargam Road, opp. Katargam Bus Stand",34.84,4,356
+TXN00462,Lassi,Drinks,Coco House,Pal,"Pal Gam, Pal-Bhatha Road",49.62,4,388
+TXN00463,Jalebi,Sweets,Ghari Ghar,Bharthana,"Bharthana Cross Road, NH-48",43.63,3,120
+TXN00464,Khichyu,Gujarati,Jay Shankar Snacks,VIP Road,"VIP Road, Vesu-Ichchhapor",45.42,5,183
+TXN00465,Fried Rice,Chinese,Noodle House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",69.16,4,70
+TXN00466,Bhel Puri,Chaat,Sev Puri House,Bhestan,"Bhestan Cross Road, Canal Road",25.9,3,383
+TXN00467,Idli Vada,South Indian,Sagar Idli House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",68.02,4,128
+TXN00468,Shawarma,Fast Food,Fast Bites,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",163.97,3,228
+TXN00469,Fafda Jalebi,Surat Special,Gopal Khaman Centre,Majura Gate,"Majura Gate, Ring Road Surat",67.86,5,434
+TXN00470,Fried Rice,Chinese,Noodle House,Bharthana,"Bharthana Cross Road, NH-48",134.08,5,138
+TXN00471,Aloo Puri,Surat Special,Ponk Market Stall,Sachin,"Sachin GIDC Main Gate, Sachin Road",31.83,4,587
+TXN00472,Hakka Noodles,Chinese,Dragon Corner,Bharthana,"Bharthana Cross Road, NH-48",92.79,3,450
+TXN00473,Aloo Puri,Surat Special,Krishna Aloo Puri,Varachha,"Varachha Main Road, near Kapodra Char Rasta",23.8,5,218
+TXN00474,Momo,Fast Food,Fast Bites,Rander,"Rander Road, near Rander Bridge",104.17,4,33
+TXN00475,Bhajiya,Snack,Street Corner,Adajan,"Adajan Patiya, near Bhatar Cross Road",55.04,4,277
+TXN00476,Idda,Surat Special,Gopal Khaman Centre,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",47.93,4,210
+TXN00477,Khawsa,Surat Special,Ponk Market Stall,Bhestan,"Bhestan Cross Road, Canal Road",53.62,3,355
+TXN00478,Patra,Gujarati,Mahalaxmi Farsan,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",59.06,3,114
+TXN00479,Hakka Noodles,Chinese,Manchurian Point,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",139.45,2,67
+TXN00480,Bhajiya,Snack,Quick Byte,Ring Road,"Ring Road, near Lal Darwaja",45.63,4,372
+TXN00481,Masala Chai,Drinks,Chai Sutta Bar,VIP Road,"VIP Road, Vesu-Ichchhapor",16.51,4,440
+TXN00482,Cold Coco,Drinks,Chai Sutta Bar,Ring Road,"Ring Road, near Lal Darwaja",36.27,3,76
+TXN00483,Dabeli,Street Snack,Kolhapuri Corner,Rander,"Rander Road, near Rander Bridge",26.61,4,339
+TXN00484,Masala Chai,Drinks,Cold Point,Sachin,"Sachin GIDC Main Gate, Sachin Road",17.61,4,231
+TXN00485,Khichyu,Gujarati,Mahalaxmi Farsan,Katargam,"Katargam Road, opp. Katargam Bus Stand",28.07,4,534
+TXN00486,Dosa,South Indian,South Indian Express,Pal,"Pal Gam, Pal-Bhatha Road",116.44,4,131
+TXN00487,Khawsa,Surat Special,Khalid Bhai Aloo Puri,Pal,"Pal Gam, Pal-Bhatha Road",58.34,3,110
+TXN00488,Idli Vada,South Indian,Idli Palace,Bhestan,"Bhestan Cross Road, Canal Road",57.89,5,227
+TXN00489,Fried Rice,Chinese,Manchurian Point,Varachha,"Varachha Main Road, near Kapodra Char Rasta",122.51,4,342
+TXN00490,Momo,Fast Food,Fast Bites,Pal,"Pal Gam, Pal-Bhatha Road",106.49,3,170
+TXN00491,Dabeli,Street Snack,Mumbai Dabeli,Udhna,"Udhna Darwaja, Udhna Main Road",39.95,3,366
+TXN00492,Masala Chai,Drinks,Lassi Centre,Pal,"Pal Gam, Pal-Bhatha Road",23.42,4,221
+TXN00493,Dalwala Samosa,Surat Special,Khalid Bhai Aloo Puri,Varachha,"Varachha Main Road, near Kapodra Char Rasta",24.51,3,573
+TXN00494,Cheese Locho,Surat Special,Bapa Sitaram Centre,Rander,"Rander Road, near Rander Bridge",40.64,5,448
+TXN00495,Dabeli,Street Snack,Mumbai Dabeli,Sachin,"Sachin GIDC Main Gate, Sachin Road",41.11,5,344
+TXN00496,Pani Puri,Chaat,Raj Chaat House,Ring Road,"Ring Road, near Lal Darwaja",46.03,4,222
+TXN00497,Khichyu,Gujarati,Gopal Stores,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",34.47,3,269
+TXN00498,Khawsa,Surat Special,Krishna Aloo Puri,Adajan,"Adajan Patiya, near Bhatar Cross Road",45.86,3,487
+TXN00499,Hakka Noodles,Chinese,Manchurian Point,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",87.88,3,405
+TXN00500,Soup,Others,Mixed Food Stall,Ring Road,"Ring Road, near Lal Darwaja",87.8,3,404
+TXN00501,Cold Coco,Drinks,Shake Station,Adajan,"Adajan Patiya, near Bhatar Cross Road",71.64,5,239
+TXN00502,Ponk Vada,Surat Special,Nylon Khaman Bhai,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",32.07,4,155
+TXN00503,Dhokla,Gujarati,Rangoli Gujarati Swaad,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",30.59,4,126
+TXN00504,Pizza Sandwich,Fast Food,Hungry Point,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",139.02,4,88
+TXN00505,Cold Coco,Drinks,Chai Sutta Bar,Varachha,"Varachha Main Road, near Kapodra Char Rasta",34.2,3,226
+TXN00506,Locho,Surat Special,Gopal Khaman Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",58.06,4,420
+TXN00507,Dosa,South Indian,Dosa Corner,Majura Gate,"Majura Gate, Ring Road Surat",104.97,4,433
+TXN00508,Pizza Sandwich,Fast Food,Fast Bites,VIP Road,"VIP Road, Vesu-Ichchhapor",142.33,1,231
+TXN00509,Fried Rice,Chinese,Chinese Express,Pal,"Pal Gam, Pal-Bhatha Road",147.36,3,347
+TXN00510,Undhiyu,Gujarati,Rangoli Gujarati Swaad,Bhestan,"Bhestan Cross Road, Canal Road",102.78,4,233
+TXN00511,Nankhatai,Sweets,Mithai Wala,Sarthana,Sarthana Nature Park Road,30.14,4,237
+TXN00512,Vada Pav,Street Snack,Street Bites,Katargam,"Katargam Road, opp. Katargam Bus Stand",36.49,4,183
+TXN00513,Chinese Rolls,Chinese,Manchurian Point,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",55.39,2,259
+TXN00514,Chinese Puff Pav,Fast Food,Fusion Corner,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",65.82,4,432
+TXN00515,Khawsa,Surat Special,Krishna Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",55.94,4,163
+TXN00516,Aloo Puri,Surat Special,Original Fafda Bhai,Majura Gate,"Majura Gate, Ring Road Surat",38.03,5,355
+TXN00517,Bhel Puri,Chaat,Pani Puri Wala,Bhestan,"Bhestan Cross Road, Canal Road",31.78,4,442
+TXN00518,Pizza Sandwich,Fast Food,Hungry Point,Rander,"Rander Road, near Rander Bridge",70.54,4,108
+TXN00519,Soup,Others,Mixed Food Stall,Ring Road,"Ring Road, near Lal Darwaja",52.16,4,443
+TXN00520,Sev Khamani,Surat Special,Khalid Bhai Aloo Puri,Chowk Bazaar,"Chowk Bazaar, Old City Surat",20.46,4,166
+TXN00521,Bhungda Batata,Surat Special,Krishna Aloo Puri,Rander,"Rander Road, near Rander Bridge",48.73,4,266
+TXN00522,Bhel Puri,Chaat,Bombay Bhel Centre,Bharthana,"Bharthana Cross Road, NH-48",43.49,3,195
+TXN00523,Hakka Noodles,Chinese,Chinese Express,Pal,"Pal Gam, Pal-Bhatha Road",60.75,4,448
+TXN00524,Bread Pakoda,Fast Food,Fusion Corner,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",23.37,5,396
+TXN00525,Burger,Fast Food,Quick Snack,Majura Gate,"Majura Gate, Ring Road Surat",99.1,4,277
+TXN00526,Ragda Pattice,Chaat,Pani Puri Wala,Pal,"Pal Gam, Pal-Bhatha Road",55.51,3,241
+TXN00527,Poha,Breakfast,Surti Nashta,Chowk Bazaar,"Chowk Bazaar, Old City Surat",39.62,5,140
+TXN00528,Dalwala Samosa,Surat Special,Khalid Bhai Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",20.36,4,325
+TXN00529,Khawsa,Surat Special,Bapa Sitaram Centre,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",59.31,4,360
+TXN00530,Chinese Puff Pav,Fast Food,Fast Bites,Citylight,"Citylight Road, near Citylight Circle",62.33,3,367
+TXN00531,Pizza Sandwich,Fast Food,Fusion Corner,Udhna,"Udhna Darwaja, Udhna Main Road",104.42,3,533
+TXN00532,Idda,Surat Special,Krishna Aloo Puri,Bharthana,"Bharthana Cross Road, NH-48",38.5,4,523
+TXN00533,Idda,Surat Special,Khalid Bhai Aloo Puri,Nanpura,"Nanpura Main Road, near Clock Tower",47.62,4,324
+TXN00534,Patra,Gujarati,Jay Shankar Snacks,Pal,"Pal Gam, Pal-Bhatha Road",37.9,5,597
+TXN00535,Frankie,Fast Food,Teen Junction,Katargam,"Katargam Road, opp. Katargam Bus Stand",111.16,4,449
+TXN00536,Manchurian,Chinese,Noodle House,VIP Road,"VIP Road, Vesu-Ichchhapor",71.55,5,559
+TXN00537,Bread Pakoda,Fast Food,College Canteen,Katargam,"Katargam Road, opp. Katargam Bus Stand",51.4,4,234
+TXN00538,Fafda Jalebi,Surat Special,Samik Khaman,Rander,"Rander Road, near Rander Bridge",50.11,3,117
+TXN00539,Dabeli,Street Snack,Street Bites,Rander,"Rander Road, near Rander Bridge",23.16,4,150
+TXN00540,Sev Khamani,Surat Special,Samik Khaman,Varachha,"Varachha Main Road, near Kapodra Char Rasta",24.78,3,50
+TXN00541,Fried Rice,Chinese,Manchurian Point,VIP Road,"VIP Road, Vesu-Ichchhapor",124.85,5,98
+TXN00542,Nankhatai,Sweets,Jalebi Corner,Varachha,"Varachha Main Road, near Kapodra Char Rasta",38.11,4,564
+TXN00543,Fafda Jalebi,Surat Special,Nylon Khaman Bhai,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",61.57,4,573
+TXN00544,Thickshake,Drinks,Lassi Centre,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",116.9,4,343
+TXN00545,Masala Chai,Drinks,Cold Point,Sarthana,Sarthana Nature Park Road,16.37,5,35
+TXN00546,Pani Puri,Chaat,Sev Puri House,Ring Road,"Ring Road, near Lal Darwaja",45.09,3,290
+TXN00547,Rasawala Khaman,Surat Special,Gopal Khaman Centre,Nanpura,"Nanpura Main Road, near Clock Tower",45.14,5,443
+TXN00548,Thickshake,Drinks,A-One Cold Coco,Bhestan,"Bhestan Cross Road, Canal Road",101.33,4,587
+TXN00549,Bhajiya,Snack,Quick Byte,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",39.58,4,276
+TXN00550,Frankie,Fast Food,Teen Junction,Sachin,"Sachin GIDC Main Gate, Sachin Road",100.31,4,47
+TXN00551,Bhajiya,Snack,Street Corner,Varachha,"Varachha Main Road, near Kapodra Char Rasta",20.77,3,528
+TXN00552,Bread Pakoda,Fast Food,Fast Bites,Bharthana,"Bharthana Cross Road, NH-48",34.17,3,263
+TXN00553,Patra,Gujarati,Gopal Stores,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",36.75,4,392
+TXN00554,Patra,Gujarati,Mahalaxmi Farsan,Bhestan,"Bhestan Cross Road, Canal Road",40.01,4,359
+TXN00555,Shawarma,Fast Food,Fast Bites,Sachin,"Sachin GIDC Main Gate, Sachin Road",97.17,4,528
+TXN00556,Poha,Breakfast,Poha Stall,Chowk Bazaar,"Chowk Bazaar, Old City Surat",37.26,2,268
+TXN00557,Sev Khamani,Surat Special,Khalid Bhai Aloo Puri,Chowk Bazaar,"Chowk Bazaar, Old City Surat",34.87,5,324
+TXN00558,Aloo Puri,Surat Special,Gopal Khaman Centre,Pal,"Pal Gam, Pal-Bhatha Road",24.57,5,480
+TXN00559,Khaja,Sweets,Surti Pedha House,Sarthana,Sarthana Nature Park Road,40.31,4,558
+TXN00560,Masala Chai,Drinks,Cold Point,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",23.46,4,570
+TXN00561,Ghari,Sweets,Jalebi Corner,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",97.17,5,102
+TXN00562,Cheese Locho,Surat Special,Ponk Market Stall,Varachha,"Varachha Main Road, near Kapodra Char Rasta",74.97,3,393
+TXN00563,Sev Khamani,Surat Special,Samik Khaman,Ring Road,"Ring Road, near Lal Darwaja",43.75,4,368
+TXN00564,Aloo Puri,Surat Special,Bapa Sitaram Centre,Ring Road,"Ring Road, near Lal Darwaja",36.18,4,168
+TXN00565,Pani Puri,Chaat,Raj Chaat House,Bharthana,"Bharthana Cross Road, NH-48",54.11,5,589
+TXN00566,Bhungda Batata,Surat Special,Nylon Khaman Bhai,Katargam,"Katargam Road, opp. Katargam Bus Stand",46.32,4,214
+TXN00567,Poha,Breakfast,Surti Nashta,Sachin,"Sachin GIDC Main Gate, Sachin Road",45.44,4,78
+TXN00568,Vada Pav,Street Snack,Mumbai Dabeli,Chowk Bazaar,"Chowk Bazaar, Old City Surat",31.26,5,364
+TXN00569,Dosa,South Indian,Chennai Tiffin,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",89.13,3,32
+TXN00570,Pani Puri,Chaat,Pani Puri Wala,Bharthana,"Bharthana Cross Road, NH-48",51.2,4,151
+TXN00571,Bhajiya,Snack,Quick Byte,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",35.17,5,285
+TXN00572,Frankie,Fast Food,Hungry Point,Pal,"Pal Gam, Pal-Bhatha Road",50.37,5,346
+TXN00573,Poha,Breakfast,Surti Nashta,Majura Gate,"Majura Gate, Ring Road Surat",21.99,4,279
+TXN00574,Masala Chai,Drinks,A-One Cold Coco,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",17.0,4,529
+TXN00575,Chinese Puff Pav,Fast Food,Fusion Corner,Pal,"Pal Gam, Pal-Bhatha Road",80.27,4,570
+TXN00576,Manchurian,Chinese,Noodle House,Sarthana,Sarthana Nature Park Road,75.6,5,471
+TXN00577,Sev Khamani,Surat Special,Gopal Khaman Centre,Pal,"Pal Gam, Pal-Bhatha Road",38.16,4,519
+TXN00578,Chinese Rolls,Chinese,Dragon Corner,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",94.27,3,474
+TXN00579,Collegian Bhel,Chaat,Pani Puri Wala,Chowk Bazaar,"Chowk Bazaar, Old City Surat",40.84,3,88
+TXN00580,Dalwala Samosa,Surat Special,Bapa Sitaram Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",25.62,5,329
+TXN00581,Dabeli,Street Snack,Kolhapuri Corner,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",36.74,4,207
+TXN00582,Soup,Others,Quick Byte,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",89.31,4,398
+TXN00583,Collegian Bhel,Chaat,Raj Chaat House,Udhna,"Udhna Darwaja, Udhna Main Road",40.56,5,251
+TXN00584,Dhokla,Gujarati,Rangoli Gujarati Swaad,Varachha,"Varachha Main Road, near Kapodra Char Rasta",44.78,4,466
+TXN00585,Masala Chai,Drinks,Lassi Centre,Majura Gate,"Majura Gate, Ring Road Surat",19.23,5,369
+TXN00586,Fafda Jalebi,Surat Special,Jani Locho,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",44.73,4,563
+TXN00587,Khawsa,Surat Special,Surti Locho House,Udhna,"Udhna Darwaja, Udhna Main Road",65.54,5,149
+TXN00588,Sev Khamani,Surat Special,Bapa Sitaram Centre,Bharthana,"Bharthana Cross Road, NH-48",43.51,4,395
+TXN00589,Sev Khamani,Surat Special,Gopal Khaman Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",49.88,5,287
+TXN00590,Sev Khamani,Surat Special,Khalid Bhai Aloo Puri,Sachin,"Sachin GIDC Main Gate, Sachin Road",37.3,3,56
+TXN00591,Sev Khamani,Surat Special,Original Fafda Bhai,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",20.17,4,380
+TXN00592,Lassi,Drinks,A-One Cold Coco,Majura Gate,"Majura Gate, Ring Road Surat",45.91,5,488
+TXN00593,Locho,Surat Special,Samik Khaman,Ring Road,"Ring Road, near Lal Darwaja",44.82,4,333
+TXN00594,Pani Puri,Chaat,Bombay Bhel Centre,Adajan,"Adajan Patiya, near Bhatar Cross Road",51.18,3,236
+TXN00595,Momo,Fast Food,Fast Bites,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",89.44,4,154
+TXN00596,Ragda Pattice,Chaat,Pani Puri Wala,Nanpura,"Nanpura Main Road, near Clock Tower",53.24,5,412
+TXN00597,Thickshake,Drinks,Coco House,Ring Road,"Ring Road, near Lal Darwaja",120.85,3,305
+TXN00598,Locho,Surat Special,Krishna Aloo Puri,Citylight,"Citylight Road, near Citylight Circle",55.39,4,569
+TXN00599,Cheese Locho,Surat Special,Surti Locho House,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",79.83,5,142
+TXN00600,Aloo Puri,Surat Special,Jani Locho,Nanpura,"Nanpura Main Road, near Clock Tower",57.6,4,317
+TXN00601,Locho,Surat Special,Bapa Sitaram Centre,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",37.69,5,500
+TXN00602,Idli Vada,South Indian,Chennai Tiffin,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",55.27,3,540
+TXN00603,Locho,Surat Special,Samik Khaman,Bhestan,"Bhestan Cross Road, Canal Road",34.64,3,93
+TXN00604,Rasawala Khaman,Surat Special,Jani Locho,Sarthana,Sarthana Nature Park Road,32.41,4,435
+TXN00605,Sev Khamani,Surat Special,Khalid Bhai Aloo Puri,VIP Road,"VIP Road, Vesu-Ichchhapor",45.12,3,433
+TXN00606,Dabeli,Street Snack,Street Bites,VIP Road,"VIP Road, Vesu-Ichchhapor",20.75,3,236
+TXN00607,Cheese Locho,Surat Special,Nylon Khaman Bhai,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",72.11,5,185
+TXN00608,Pani Puri,Chaat,Sev Puri House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",47.53,5,467
+TXN00609,Collegian Bhel,Chaat,Chaat Corner,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",44.2,2,37
+TXN00610,Cold Coco,Drinks,Shake Station,Sachin,"Sachin GIDC Main Gate, Sachin Road",34.23,4,468
+TXN00611,Aloo Puri,Surat Special,Gopal Khaman Centre,Citylight,"Citylight Road, near Citylight Circle",40.06,5,184
+TXN00612,Maggie,Fast Food,Fusion Corner,Bhestan,"Bhestan Cross Road, Canal Road",52.03,3,494
+TXN00613,Masala Chai,Drinks,Cold Point,Majura Gate,"Majura Gate, Ring Road Surat",19.3,5,395
+TXN00614,Rasawala Khaman,Surat Special,Gopal Khaman Centre,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",33.06,4,93
+TXN00615,Shawarma,Fast Food,College Canteen,Nanpura,"Nanpura Main Road, near Clock Tower",110.61,4,127
+TXN00616,Chinese Rolls,Chinese,Manchurian Point,VIP Road,"VIP Road, Vesu-Ichchhapor",64.76,3,305
+TXN00617,Khawsa,Surat Special,Samik Khaman,VIP Road,"VIP Road, Vesu-Ichchhapor",67.7,3,514
+TXN00618,Dalwala Samosa,Surat Special,Krishna Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",39.63,3,325
+TXN00619,Pizza Sandwich,Fast Food,Fusion Corner,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",89.36,3,597
+TXN00620,Jalebi,Sweets,Mithai Wala,Nanpura,"Nanpura Main Road, near Clock Tower",30.97,4,42
+TXN00621,Locho,Surat Special,Surti Locho House,Rander,"Rander Road, near Rander Bridge",30.95,5,367
+TXN00622,Cheese Locho,Surat Special,Nylon Khaman Bhai,Udhna,"Udhna Darwaja, Udhna Main Road",46.2,3,60
+TXN00623,Bhel Puri,Chaat,Chaat Corner,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",40.43,3,221
+TXN00624,Ragda Pattice,Chaat,Bombay Bhel Centre,Udhna,"Udhna Darwaja, Udhna Main Road",50.22,3,384
+TXN00625,Masala Chai,Drinks,Lassi Centre,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",19.76,2,276
+TXN00626,Bhel Puri,Chaat,Raj Chaat House,Nanpura,"Nanpura Main Road, near Clock Tower",42.88,3,255
+TXN00627,Dabeli,Street Snack,Mumbai Dabeli,Bhestan,"Bhestan Cross Road, Canal Road",41.75,4,400
+TXN00628,Jalebi,Sweets,Jalebi Corner,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",39.93,3,532
+TXN00629,Aloo Puri,Surat Special,Khalid Bhai Aloo Puri,Sarthana,Sarthana Nature Park Road,50.61,5,247
+TXN00630,Dalwala Samosa,Surat Special,Ponk Market Stall,VIP Road,"VIP Road, Vesu-Ichchhapor",27.31,4,240
+TXN00631,Ghari,Sweets,Ghari Ghar,Sarthana,Sarthana Nature Park Road,108.78,4,468
+TXN00632,Momo,Fast Food,Quick Snack,Sarthana,Sarthana Nature Park Road,79.13,4,517
+TXN00633,Bhajiya,Snack,Mixed Food Stall,Chowk Bazaar,"Chowk Bazaar, Old City Surat",58.06,3,217
+TXN00634,Ponk Vada,Surat Special,Samik Khaman,Bharthana,"Bharthana Cross Road, NH-48",39.19,4,216
+TXN00635,Rasawala Khaman,Surat Special,Samik Khaman,Udhna,"Udhna Darwaja, Udhna Main Road",45.64,3,480
+TXN00636,Dabeli,Street Snack,Vada Pav Express,Adajan,"Adajan Patiya, near Bhatar Cross Road",32.2,5,451
+TXN00637,Ponk Vada,Surat Special,Gopal Khaman Centre,Sachin,"Sachin GIDC Main Gate, Sachin Road",52.85,3,235
+TXN00638,Fafda Jalebi,Surat Special,Original Fafda Bhai,Adajan,"Adajan Patiya, near Bhatar Cross Road",44.7,3,206
+TXN00639,Dalwala Samosa,Surat Special,Jani Locho,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",31.82,3,516
+TXN00640,Bhel Puri,Chaat,Sev Puri House,Rander,"Rander Road, near Rander Bridge",40.59,4,305
+TXN00641,Aloo Puri,Surat Special,Khalid Bhai Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",26.08,4,302
+TXN00642,Dhokla,Gujarati,Shah Farsan Mart,Sachin,"Sachin GIDC Main Gate, Sachin Road",48.46,5,357
+TXN00643,Cheese Locho,Surat Special,Original Fafda Bhai,Sachin,"Sachin GIDC Main Gate, Sachin Road",71.43,4,258
+TXN00644,Dhokla,Gujarati,Jay Shankar Snacks,Pal,"Pal Gam, Pal-Bhatha Road",42.82,3,31
+TXN00645,Sev Khamani,Surat Special,Khalid Bhai Aloo Puri,VIP Road,"VIP Road, Vesu-Ichchhapor",41.12,5,527
+TXN00646,Momo,Fast Food,College Canteen,Bharthana,"Bharthana Cross Road, NH-48",83.3,4,596
+TXN00647,Bhungda Batata,Surat Special,Nylon Khaman Bhai,Pal,"Pal Gam, Pal-Bhatha Road",26.8,4,209
+TXN00648,Thickshake,Drinks,Lassi Centre,Nanpura,"Nanpura Main Road, near Clock Tower",105.11,2,446
+TXN00649,Maggie,Fast Food,Hungry Point,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",90.35,3,127
+TXN00650,Collegian Bhel,Chaat,Raj Chaat House,Citylight,"Citylight Road, near Citylight Circle",43.44,4,266
+TXN00651,Rasawala Khaman,Surat Special,Ponk Market Stall,Bharthana,"Bharthana Cross Road, NH-48",38.25,4,219
+TXN00652,Ponk Vada,Surat Special,Khalid Bhai Aloo Puri,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",54.43,3,168
+TXN00653,Bhungda Batata,Surat Special,Khalid Bhai Aloo Puri,Sarthana,Sarthana Nature Park Road,26.32,4,453
+TXN00654,Jalebi,Sweets,Surti Pedha House,Udhna,"Udhna Darwaja, Udhna Main Road",21.98,1,221
+TXN00655,Vada Pav,Street Snack,Mumbai Dabeli,Ring Road,"Ring Road, near Lal Darwaja",22.63,3,400
+TXN00656,Sev Khamani,Surat Special,Nylon Khaman Bhai,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",20.9,5,92
+TXN00657,Idli Vada,South Indian,Dosa Corner,Sachin,"Sachin GIDC Main Gate, Sachin Road",55.48,4,35
+TXN00658,Pani Puri,Chaat,Chaat Corner,Ring Road,"Ring Road, near Lal Darwaja",55.44,5,400
+TXN00659,Lassi,Drinks,Lassi Centre,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",47.52,5,87
+TXN00660,Khichyu,Gujarati,Jay Shankar Snacks,Chowk Bazaar,"Chowk Bazaar, Old City Surat",40.34,4,257
+TXN00661,Pani Puri,Chaat,Pani Puri Wala,Bharthana,"Bharthana Cross Road, NH-48",39.36,3,239
+TXN00662,Soup,Others,Mixed Food Stall,Citylight,"Citylight Road, near Citylight Circle",96.13,3,399
+TXN00663,Nankhatai,Sweets,Surti Pedha House,Rander,"Rander Road, near Rander Bridge",16.55,2,213
+TXN00664,Fafda Jalebi,Surat Special,Nylon Khaman Bhai,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",43.66,4,540
+TXN00665,Rasawala Khaman,Surat Special,Krishna Aloo Puri,Katargam,"Katargam Road, opp. Katargam Bus Stand",27.4,4,102
+TXN00666,Locho,Surat Special,Nylon Khaman Bhai,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",45.23,5,34
+TXN00667,Fafda Jalebi,Surat Special,Original Fafda Bhai,Adajan,"Adajan Patiya, near Bhatar Cross Road",67.66,5,192
+TXN00668,Locho,Surat Special,Ponk Market Stall,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",48.22,4,191
+TXN00669,Cheese Locho,Surat Special,Jani Locho,VIP Road,"VIP Road, Vesu-Ichchhapor",70.3,4,212
+TXN00670,Idli Vada,South Indian,Sagar Idli House,Citylight,"Citylight Road, near Citylight Circle",47.6,5,407
+TXN00671,Locho,Surat Special,Khalid Bhai Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",53.79,3,510
+TXN00672,Momo,Fast Food,College Canteen,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",97.75,5,331
+TXN00673,Khawsa,Surat Special,Samik Khaman,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",66.1,4,332
+TXN00674,Bhajiya,Snack,Quick Byte,Rander,"Rander Road, near Rander Bridge",57.26,5,221
+TXN00675,Poha,Breakfast,Surti Nashta,Adajan,"Adajan Patiya, near Bhatar Cross Road",31.99,3,532
+TXN00676,Soup,Others,Mixed Food Stall,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",86.8,2,340
+TXN00677,Rasawala Khaman,Surat Special,Nylon Khaman Bhai,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",22.77,4,226
+TXN00678,Poha,Breakfast,Breakfast Corner,Bhestan,"Bhestan Cross Road, Canal Road",37.85,4,59
+TXN00679,Hakka Noodles,Chinese,Noodle House,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",80.08,5,474
+TXN00680,Chinese Puff Pav,Fast Food,Fast Bites,Bhestan,"Bhestan Cross Road, Canal Road",65.87,3,276
+TXN00681,Pizza Sandwich,Fast Food,Hungry Point,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",122.28,4,581
+TXN00682,Dalwala Samosa,Surat Special,Khalid Bhai Aloo Puri,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",21.32,4,455
+TXN00683,Locho,Surat Special,Khalid Bhai Aloo Puri,Majura Gate,"Majura Gate, Ring Road Surat",27.68,5,237
+TXN00684,Thickshake,Drinks,Chai Sutta Bar,Sachin,"Sachin GIDC Main Gate, Sachin Road",132.51,3,195
+TXN00685,Chinese Rolls,Chinese,Noodle House,Pal,"Pal Gam, Pal-Bhatha Road",83.75,5,395
+TXN00686,Patra,Gujarati,Rangoli Gujarati Swaad,Bharthana,"Bharthana Cross Road, NH-48",45.18,4,298
+TXN00687,Khichyu,Gujarati,Rangoli Gujarati Swaad,Pal,"Pal Gam, Pal-Bhatha Road",26.13,1,599
+TXN00688,Idli Vada,South Indian,Sagar Idli House,Pal,"Pal Gam, Pal-Bhatha Road",54.07,5,561
+TXN00689,Frankie,Fast Food,College Canteen,Udhna,"Udhna Darwaja, Udhna Main Road",95.79,4,417
+TXN00690,Cheese Locho,Surat Special,Ponk Market Stall,Pal,"Pal Gam, Pal-Bhatha Road",68.59,3,413
+TXN00691,Dhokla,Gujarati,Gopal Stores,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",43.21,2,448
+TXN00692,Vada Pav,Street Snack,Kolhapuri Corner,Pal,"Pal Gam, Pal-Bhatha Road",30.64,4,151
+TXN00693,Collegian Bhel,Chaat,Chaat Corner,Citylight,"Citylight Road, near Citylight Circle",62.59,4,174
+TXN00694,Fafda Jalebi,Surat Special,Bapa Sitaram Centre,Sarthana,Sarthana Nature Park Road,34.23,4,170
+TXN00695,Rasawala Khaman,Surat Special,Original Fafda Bhai,Udhna,"Udhna Darwaja, Udhna Main Road",36.13,4,492
+TXN00696,Nankhatai,Sweets,Surti Pedha House,Majura Gate,"Majura Gate, Ring Road Surat",19.54,3,219
+TXN00697,Idli Vada,South Indian,Chennai Tiffin,Rander,"Rander Road, near Rander Bridge",38.8,4,223
+TXN00698,Khichyu,Gujarati,Gopal Stores,Adajan,"Adajan Patiya, near Bhatar Cross Road",27.87,3,533
+TXN00699,Locho,Surat Special,Krishna Aloo Puri,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",38.29,4,487
+TXN00700,Ragda Pattice,Chaat,Bombay Bhel Centre,Udhna,"Udhna Darwaja, Udhna Main Road",31.72,5,452
+TXN00701,Ponk Vada,Surat Special,Gopal Khaman Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",63.32,4,523
+TXN00702,Khawsa,Surat Special,Jani Locho,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",60.73,4,175
+TXN00703,Dhokla,Gujarati,Shah Farsan Mart,Majura Gate,"Majura Gate, Ring Road Surat",35.42,4,241
+TXN00704,Sev Khamani,Surat Special,Nylon Khaman Bhai,Udhna,"Udhna Darwaja, Udhna Main Road",21.18,4,430
+TXN00705,Khawsa,Surat Special,Jani Locho,Rander,"Rander Road, near Rander Bridge",39.36,4,445
+TXN00706,Idda,Surat Special,Krishna Aloo Puri,Udhna,"Udhna Darwaja, Udhna Main Road",48.4,4,544
+TXN00707,Dhokla,Gujarati,Jay Shankar Snacks,Bhestan,"Bhestan Cross Road, Canal Road",25.73,4,559
+TXN00708,Pizza Sandwich,Fast Food,Fusion Corner,Pal,"Pal Gam, Pal-Bhatha Road",144.47,3,112
+TXN00709,Dalwala Samosa,Surat Special,Surti Locho House,Majura Gate,"Majura Gate, Ring Road Surat",22.68,4,59
+TXN00710,Cold Coco,Drinks,A-One Cold Coco,Katargam,"Katargam Road, opp. Katargam Bus Stand",58.27,4,519
+TXN00711,Khaja,Sweets,Surti Pedha House,Bharthana,"Bharthana Cross Road, NH-48",33.62,5,54
+TXN00712,Bhungda Batata,Surat Special,Krishna Aloo Puri,Bharthana,"Bharthana Cross Road, NH-48",38.07,3,128
+TXN00713,Ragda Pattice,Chaat,Pani Puri Wala,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",63.21,5,532
+TXN00714,Poha,Breakfast,Surti Nashta,Pal,"Pal Gam, Pal-Bhatha Road",28.4,3,150
+TXN00715,Pani Puri,Chaat,Bombay Bhel Centre,Nanpura,"Nanpura Main Road, near Clock Tower",31.52,2,270
+TXN00716,Chinese Rolls,Chinese,Chinese Express,Ring Road,"Ring Road, near Lal Darwaja",110.06,4,291
+TXN00717,Burger,Fast Food,Fusion Corner,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",87.58,2,105
+TXN00718,Hakka Noodles,Chinese,Noodle House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",147.64,4,312
+TXN00719,Sev Khamani,Surat Special,Nylon Khaman Bhai,Majura Gate,"Majura Gate, Ring Road Surat",47.13,4,41
+TXN00720,Undhiyu,Gujarati,Gopal Stores,Chowk Bazaar,"Chowk Bazaar, Old City Surat",176.68,3,405
+TXN00721,Manchurian,Chinese,Dragon Corner,Rander,"Rander Road, near Rander Bridge",67.01,2,204
+TXN00722,Locho,Surat Special,Surti Locho House,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",27.92,4,100
+TXN00723,Khawsa,Surat Special,Jani Locho,Chowk Bazaar,"Chowk Bazaar, Old City Surat",49.7,4,224
+TXN00724,Jalebi,Sweets,Jalebi Corner,Majura Gate,"Majura Gate, Ring Road Surat",40.81,4,490
+TXN00725,Khichyu,Gujarati,Rangoli Gujarati Swaad,Nanpura,"Nanpura Main Road, near Clock Tower",44.16,4,314
+TXN00726,Bread Pakoda,Fast Food,Hungry Point,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",30.73,4,253
+TXN00727,Sev Khamani,Surat Special,Bapa Sitaram Centre,Citylight,"Citylight Road, near Citylight Circle",21.7,2,74
+TXN00728,Maggie,Fast Food,Fast Bites,Ring Road,"Ring Road, near Lal Darwaja",51.61,4,250
+TXN00729,Cheese Locho,Surat Special,Samik Khaman,Rander,"Rander Road, near Rander Bridge",53.49,4,579
+TXN00730,Locho,Surat Special,Jani Locho,Udhna,"Udhna Darwaja, Udhna Main Road",48.53,5,38
+TXN00731,Locho,Surat Special,Bapa Sitaram Centre,Rander,"Rander Road, near Rander Bridge",38.89,3,307
+TXN00732,Pizza Sandwich,Fast Food,Teen Junction,Rander,"Rander Road, near Rander Bridge",149.08,2,164
+TXN00733,Thickshake,Drinks,Coco House,Rander,"Rander Road, near Rander Bridge",75.22,4,192
+TXN00734,Bhajiya,Snack,Quick Byte,Ring Road,"Ring Road, near Lal Darwaja",38.71,4,167
+TXN00735,Pani Puri,Chaat,Bombay Bhel Centre,Katargam,"Katargam Road, opp. Katargam Bus Stand",39.91,4,173
+TXN00736,Shawarma,Fast Food,College Canteen,Citylight,"Citylight Road, near Citylight Circle",82.35,4,117
+TXN00737,Poha,Breakfast,Breakfast Corner,Varachha,"Varachha Main Road, near Kapodra Char Rasta",36.69,5,439
+TXN00738,Pizza Sandwich,Fast Food,Fast Bites,Majura Gate,"Majura Gate, Ring Road Surat",82.82,4,377
+TXN00739,Vada Pav,Street Snack,Kolhapuri Corner,Varachha,"Varachha Main Road, near Kapodra Char Rasta",26.31,4,415
+TXN00740,Bhel Puri,Chaat,Chaat Corner,Nanpura,"Nanpura Main Road, near Clock Tower",27.57,3,325
+TXN00741,Dabeli,Street Snack,Kolhapuri Corner,VIP Road,"VIP Road, Vesu-Ichchhapor",48.91,3,224
+TXN00742,Idli Vada,South Indian,Dosa Corner,Nanpura,"Nanpura Main Road, near Clock Tower",53.77,4,345
+TXN00743,Jalebi,Sweets,Surti Pedha House,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",24.3,1,473
+TXN00744,Collegian Bhel,Chaat,Raj Chaat House,Nanpura,"Nanpura Main Road, near Clock Tower",55.01,4,583
+TXN00745,Fafda Jalebi,Surat Special,Surti Locho House,Majura Gate,"Majura Gate, Ring Road Surat",56.02,3,214
+TXN00746,Momo,Fast Food,Fast Bites,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",53.15,4,191
+TXN00747,Bhel Puri,Chaat,Chaat Corner,Katargam,"Katargam Road, opp. Katargam Bus Stand",33.3,4,230
+TXN00748,Ponk Vada,Surat Special,Ponk Market Stall,Nanpura,"Nanpura Main Road, near Clock Tower",40.34,2,89
+TXN00749,Dosa,South Indian,Sagar Idli House,Katargam,"Katargam Road, opp. Katargam Bus Stand",97.1,4,415
+TXN00750,Masala Chai,Drinks,Shake Station,Bharthana,"Bharthana Cross Road, NH-48",11.01,5,185
+TXN00751,Rasawala Khaman,Surat Special,Gopal Khaman Centre,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",35.01,3,157
+TXN00752,Manchurian,Chinese,Chinese Express,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",71.46,4,449
+TXN00753,Masala Chai,Drinks,A-One Cold Coco,Bharthana,"Bharthana Cross Road, NH-48",28.01,5,193
+TXN00754,Dhokla,Gujarati,Shah Farsan Mart,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",37.44,4,152
+TXN00755,Sev Khamani,Surat Special,Surti Locho House,Citylight,"Citylight Road, near Citylight Circle",39.86,4,491
+TXN00756,Maggie,Fast Food,College Canteen,Sarthana,Sarthana Nature Park Road,83.73,3,171
+TXN00757,Masala Chai,Drinks,Chai Sutta Bar,Sarthana,Sarthana Nature Park Road,12.69,2,339
+TXN00758,Ponk Vada,Surat Special,Bapa Sitaram Centre,Majura Gate,"Majura Gate, Ring Road Surat",42.73,5,235
+TXN00759,Momo,Fast Food,Fusion Corner,Majura Gate,"Majura Gate, Ring Road Surat",50.0,4,505
+TXN00760,Maggie,Fast Food,College Canteen,Ring Road,"Ring Road, near Lal Darwaja",40.77,4,280
+TXN00761,Sev Khamani,Surat Special,Krishna Aloo Puri,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",46.96,4,540
+TXN00762,Dhokla,Gujarati,Rangoli Gujarati Swaad,Katargam,"Katargam Road, opp. Katargam Bus Stand",49.67,3,101
+TXN00763,Fafda Jalebi,Surat Special,Jani Locho,Varachha,"Varachha Main Road, near Kapodra Char Rasta",35.52,3,595
+TXN00764,Jalebi,Sweets,Ghari Ghar,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",22.63,2,561
+TXN00765,Aloo Puri,Surat Special,Krishna Aloo Puri,Bharthana,"Bharthana Cross Road, NH-48",52.5,4,140
+TXN00766,Khichyu,Gujarati,Mahalaxmi Farsan,Varachha,"Varachha Main Road, near Kapodra Char Rasta",34.67,5,37
+TXN00767,Khaja,Sweets,Mithai Wala,Citylight,"Citylight Road, near Citylight Circle",34.59,4,504
+TXN00768,Shawarma,Fast Food,Quick Snack,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",137.26,3,272
+TXN00769,Pani Puri,Chaat,Pani Puri Wala,Ring Road,"Ring Road, near Lal Darwaja",48.58,3,217
+TXN00770,Pizza Sandwich,Fast Food,Teen Junction,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",131.69,3,229
+TXN00771,Rasawala Khaman,Surat Special,Original Fafda Bhai,Nanpura,"Nanpura Main Road, near Clock Tower",23.24,4,328
+TXN00772,Bread Pakoda,Fast Food,Quick Snack,Chowk Bazaar,"Chowk Bazaar, Old City Surat",50.86,4,580
+TXN00773,Sev Khamani,Surat Special,Gopal Khaman Centre,Ring Road,"Ring Road, near Lal Darwaja",27.01,4,440
+TXN00774,Poha,Breakfast,Poha Stall,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",35.7,3,398
+TXN00775,Maggie,Fast Food,Quick Snack,Nanpura,"Nanpura Main Road, near Clock Tower",93.88,5,472
+TXN00776,Sev Khamani,Surat Special,Samik Khaman,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",46.81,3,388
+TXN00777,Fafda Jalebi,Surat Special,Ponk Market Stall,Rander,"Rander Road, near Rander Bridge",58.02,5,592
+TXN00778,Undhiyu,Gujarati,Rangoli Gujarati Swaad,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",117.89,2,410
+TXN00779,Undhiyu,Gujarati,Jay Shankar Snacks,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",127.51,4,395
+TXN00780,Lassi,Drinks,Lassi Centre,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",76.74,3,527
+TXN00781,Cold Coco,Drinks,Cold Point,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",48.89,2,496
+TXN00782,Ponk Vada,Surat Special,Jani Locho,Varachha,"Varachha Main Road, near Kapodra Char Rasta",36.64,2,377
+TXN00783,Dalwala Samosa,Surat Special,Krishna Aloo Puri,Pal,"Pal Gam, Pal-Bhatha Road",26.29,4,122
+TXN00784,Pani Puri,Chaat,Raj Chaat House,Chowk Bazaar,"Chowk Bazaar, Old City Surat",42.44,4,588
+TXN00785,Locho,Surat Special,Original Fafda Bhai,Althan,"Althan-Bhimrad Road, near Althan Petrol Pump",27.15,5,519
+TXN00786,Dosa,South Indian,Sagar Idli House,Sarthana,Sarthana Nature Park Road,116.82,3,470
+TXN00787,Khichyu,Gujarati,Rangoli Gujarati Swaad,Sarthana,Sarthana Nature Park Road,23.34,5,542
+TXN00788,Poha,Breakfast,Indori Poha Centre,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",40.27,2,456
+TXN00789,Dabeli,Street Snack,Vada Pav Express,Rander,"Rander Road, near Rander Bridge",21.26,4,218
+TXN00790,Manchurian,Chinese,Noodle House,Adajan,"Adajan Patiya, near Bhatar Cross Road",87.64,5,312
+TXN00791,Locho,Surat Special,Ponk Market Stall,Bharthana,"Bharthana Cross Road, NH-48",38.87,4,557
+TXN00792,Bhungda Batata,Surat Special,Jani Locho,Adajan,"Adajan Patiya, near Bhatar Cross Road",38.43,4,68
+TXN00793,Collegian Bhel,Chaat,Chaat Corner,Bhestan,"Bhestan Cross Road, Canal Road",38.03,3,95
+TXN00794,Nankhatai,Sweets,Jalebi Corner,Ghod Dod Road,"Ghod Dod Road, near Athwa Gate",35.72,5,284
+TXN00795,Aloo Puri,Surat Special,Khalid Bhai Aloo Puri,Sarthana,Sarthana Nature Park Road,32.92,5,119
+TXN00796,Shawarma,Fast Food,College Canteen,Chowk Bazaar,"Chowk Bazaar, Old City Surat",152.21,2,48
+TXN00797,Chinese Rolls,Chinese,Chinese Express,Pandesara,"Pandesara GIDC, near Pandesara Bus Stand",90.65,5,62
+TXN00798,Patra,Gujarati,Rangoli Gujarati Swaad,Nanpura,"Nanpura Main Road, near Clock Tower",52.51,4,452
+TXN00799,Cold Coco,Drinks,Chai Sutta Bar,Bhestan,"Bhestan Cross Road, Canal Road",34.31,5,190
+TXN00800,Chinese Rolls,Chinese,Chinese Express,Vesu,"Vesu Circle, near Sachin Tendulkar Stadium",74.61,4,516

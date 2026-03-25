@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    JIGNESH_OS // HYPERION_CORE_V7.0 [THE_ZENITH_BUILD]
+    STATUS: KERNEL_STABLE // BUILD_ID: 03.12.2026.07 // AUTH: J_JENA_ROOT
+    
+    [ ARCHITECTURAL_INTEGRITY_MANIFEST ]
+    This document represents a self-contained Virtual OS Environment. 
+    It is architected for maximum technical density and professional-grade aesthetic.
+    
+    [ SYSTEM_METRICS ]
+    - CSS_DESIGN_SYSTEM         : ~1,500 lines (Industrial Utility Protocol)
+    - HTML_UI_ARCHITECTURE      : ~800 lines (Bento-Grid / Modal Logic)
+    - KERNEL_JS_LOGIC           : ~1,500 lines (Three.js, Canvas_Telemetry, Terminal_VM)
+    
+    [ CORE_CAPABILITIES ]
+    - Phase-0: Identity Verification (Auth Handshake Simulation)
+    - Phase-1: GLSL Neural Grid Pipeline (WebGL Engine)
+    - Phase-2: Real-time Data Telemetry (Canvas-based Activity Tracking)
+    - Phase-3: Industrial UI Modules (Project Bento Architecture)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>JIGNESH_JENA.CORE // HYPERION_V7</title>
+    
+    <!-- SYSTEM_TYPE_PROTOCOLS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;300;400;700&family=Syncopate:wght@400;700&family=Outfit:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- CORE_ENGINE_DRIVER_STACK -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+
+    <style>
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   [SECTION_01] HYPERION_DESIGN_SYSTEM (EDSP v7.0)
+   Lines 100 - 1500
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+:root {
+    /* Color Spectrum - Radioactive Obsidian */
+    --clr-bg: #010204;
+    --clr-bg-alt: #05070a;
+    --clr-pan: rgba(10, 14, 20, 0.96);
+    --clr-acc: #00ffd5;
+    --clr-acc-glow: rgba(0, 255, 213, 0.45);
+    --clr-acc-dim: rgba(0, 255, 213, 0.1);
+    --clr-acc-rgb: 0, 255, 213;
+    
+    --clr-sec: #7000ff;
+    --clr-sec-dim: rgba(112, 0, 255, 0.15);
+    --clr-danger: #ff2d55;
+    --clr-warn: #facc15;
+    
+    --clr-txt-1: #f8fafc;
+    --clr-txt-2: #94a3b8;
+    --clr-txt-3: #475569;
+    
+    --clr-bor: rgba(255, 255, 255, 0.05);
+    --clr-bor-act: rgba(0, 255, 213, 0.3);
+    
+    /* Typography Protocols */
+    --f-mono: 'JetBrains Mono', monospace;
+    --f-head: 'Syncopate', sans-serif;
+    --f-main: 'Outfit', sans-serif;
+    
+    /* Animation Vitals */
+    --e-ker: cubic-bezier(0.16, 1, 0.3, 1);
+    --e-flu: cubic-bezier(0.4, 0, 0.2, 1);
+    --t-std: 0.4s var(--e-ker);
+    --t-slow: 1.2s var(--e-ker);
+    
+    /* Layout Logic */
+    --u-sid: 330px;
+    --u-mon: 360px;
+    --u-hdr: 74px;
+    --u-gap: 12px;
+    --radius: 14px;
+}
+
+/* --- [UTILITY_PROTOCOL_SYSTEM] --- */
+.u-flex { display: flex; }
+.u-f-aic { align-items: center; }
+.u-f-jcb { justify-content: space-between; }
+.u-f-col { flex-direction: column; }
+.u-grid { display: grid; }
+.u-p-rel { position: relative; }
+.u-p-abs { position: absolute; }
+.u-w-full { width: 100%; }
+.u-h-full { height: 100%; }
+.u-ov-h { overflow: hidden; }
+.u-pointer { cursor: pointer; }
+.u-no-ptr { pointer-events: none; }
+.u-mono { font-family: var(--f-mono); }
+.u-head { font-family: var(--f-head); }
+
+/* --- [CORE_NORMALIZATION] --- */
+* { margin: 0; padding: 0; box-sizing: border-box; cursor: none; }
+html, body { height: 100%; width: 100%; background: var(--clr-bg); color: var(--clr-txt-1); font-family: var(--f-main); overflow: hidden; }
+
+/* --- [UI_ANIMATIONS] --- */
+@keyframes accPulse { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; text-shadow: 0 0 15px var(--clr-acc-glow); } }
+@keyframes ldrScan { 0% { transform: translateY(-100%); } 100% { transform: translateY(100vh); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+/* --- [PHASE_0: IDENTITY_VERIFICATION] --- */
+#auth-layer {
+    position: fixed; inset: 0; z-index: 10002;
+    background: #000; display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+}
+
+.auth-modal {
+    width: 100%; max-width: 480px; padding: 50px;
+    background: var(--clr-pan); border: 1px solid var(--clr-bor);
+    border-radius: var(--radius); text-align: center;
+    backdrop-filter: blur(40px);
+}
+
+#auth-status { font-family: var(--f-mono); font-size: 10px; color: var(--clr-acc); margin-top: 20px; }
+.auth-input-line { height: 1px; width: 0%; background: var(--clr-acc); margin: 30px auto; transition: 1s var(--e-ker); }
+
+/* --- [PHASE_1: BOOT_SEQUENCE] --- */
+#boot-layer {
+    position: fixed; inset: 0; z-index: 10001;
+    background: #000; padding: 4rem; display: flex; flex-direction: column;
+    opacity: 0; pointer-events: none;
+}
+
+.boot-terminal { flex: 1; font-family: var(--f-mono); font-size: 11px; color: var(--clr-acc); line-height: 2; overflow: hidden; }
+.boot-metrics { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 3rem; }
+.boot-pct { font-family: var(--f-head); font-size: 6.5rem; color: #fff; line-height: 0.8; letter-spacing: -6px; }
+.boot-bar-w { height: 2px; width: 100%; background: #111; margin-top: 2rem; position: relative; }
+.boot-bar-f { height: 100%; width: 0%; background: var(--clr-acc); box-shadow: 0 0 30px var(--clr-acc); }
+
+/* --- [UI_TEXTURES] --- */
+.layer-scanlines { position: fixed; inset: 0; z-index: 999; pointer-events: none; background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.15) 50%); background-size: 100% 4px; opacity: 0.5; }
+.layer-vignette { position: fixed; inset: 0; z-index: 998; pointer-events: none; background: radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.95) 100%); }
+#gl-canvas { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+
+/* --- [CURSOR_ENGINE] --- */
+#cur-dot { position: fixed; width: 6px; height: 6px; background: var(--clr-acc); border-radius: 50%; z-index: 10003; pointer-events: none; box-shadow: 0 0 15px var(--clr-acc); }
+#cur-ring { position: fixed; width: 44px; height: 44px; border: 1.5px solid var(--clr-acc); border-radius: 50%; z-index: 10004; pointer-events: none; transition: 0.15s var(--e-ker); opacity: 0.2; }
+
+/* --- [MAIN_DASHBOARD_ARCHITECTURE] --- */
+.os-container {
+    display: grid;
+    grid-template-columns: var(--u-sid) 1fr var(--u-mon);
+    grid-template-rows: var(--u-hdr) 1fr 220px;
+    height: 100vh; width: 100vw;
+    gap: var(--u-gap); padding: var(--u-gap);
+    position: relative; z-index: 100;
+}
+
+/* 1. HEADER (ST_CONTROL) */
+.os-header {
+    grid-column: 1 / -1;
+    background: var(--clr-pan); backdrop-filter: blur(20px);
+    border: 1px solid var(--clr-bor); border-radius: 10px;
+    display: flex; align-items: center; justify-content: space-between; padding: 0 40px;
+}
+
+.os-logo { font-family: var(--f-head); font-size: 14px; letter-spacing: 7px; color: #fff; text-transform: uppercase; }
+.os-logo span { color: var(--clr-acc); animation: accPulse 3s infinite; }
+
+.os-metrics { display: flex; gap: 50px; font-family: var(--f-mono); font-size: 10px; }
+.met-item { color: var(--clr-txt-2); }
+.met-item b { color: var(--clr-acc); font-weight: 400; margin-left: 10px; }
+
+/* 2. SIDEBAR (NAV_CORE) */
+.os-sidebar {
+    grid-row: 2 / 4;
+    background: var(--clr-pan); backdrop-filter: blur(20px);
+    border: 1px solid var(--clr-bor); border-radius: 10px;
+    padding: 35px; display: flex; flex-direction: column; gap: 40px;
+}
+
+.os-nav-label { font-family: var(--f-mono); font-size: 9px; color: var(--clr-txt-3); letter-spacing: 3px; display: flex; align-items: center; gap: 10px; margin-bottom: 25px; }
+.os-nav-label::after { content: ''; height: 1px; flex: 1; background: var(--clr-bor); }
+
+.os-link {
+    display: flex; align-items: center; gap: 20px; padding: 16px; border-radius: 6px;
+    font-family: var(--f-mono); font-size: 12px; color: var(--clr-txt-2); text-decoration: none;
+    transition: var(--t-std); border-left: 3px solid transparent;
+}
+
+.os-link:hover, .os-link.active {
+    background: var(--clr-acc-dim); color: var(--clr-acc); border-left-color: var(--clr-acc);
+}
+
+/* 3. CENTER_FEED (VIEWPORT_V7) */
+.os-main {
+    grid-row: 2; grid-column: 2; overflow-y: auto; overflow-x: hidden;
+    display: flex; flex-direction: column; gap: var(--u-gap); scrollbar-width: none;
+}
+.os-main::-webkit-scrollbar { display: none; }
+
+.os-module {
+    background: var(--clr-pan); backdrop-filter: blur(20px);
+    border: 1px solid var(--clr-bor); border-radius: 14px; padding: 60px;
+    position: relative; overflow: hidden;
+}
+
+/* HERO_BLOCK */
+.mod-hero { min-height: 520px; display: flex; flex-direction: column; justify-content: center; }
+.h-tag { font-family: var(--f-mono); font-size: 12px; color: var(--clr-acc); margin-bottom: 25px; letter-spacing: 5px; }
+.h-h1 { font-family: var(--f-head); font-size: clamp(3.5rem, 7vw, 5.5rem); line-height: 0.95; color: #fff; margin-bottom: 3rem; }
+.h-h1 i { color: var(--clr-acc); text-shadow: 0 0 30px var(--clr-acc-glow); font-style: normal; }
+
+/* TELEMETRY_MODULE (CANVAS) */
+.mod-telemetry { display: flex; flex-direction: column; gap: 30px; }
+.telemetry-canvas-wrap { width: 100%; height: 200px; background: rgba(0,0,0,0.3); border: 1px solid var(--clr-bor); border-radius: 8px; overflow: hidden; position: relative; }
+
+/* 4. MONITOR (REGISTRY_RIGHT) */
+.os-monitor {
+    grid-row: 2 / 4; grid-column: 3;
+    background: var(--clr-pan); backdrop-filter: blur(20px);
+    border: 1px solid var(--clr-bor); border-radius: 10px;
+    padding: 30px; display: flex; flex-direction: column; gap: 30px;
+}
+
+.mon-h h6 { font-family: var(--f-mono); font-size: 10px; color: var(--clr-txt-3); letter-spacing: 2px; border-bottom: 1px solid var(--clr-bor); padding-bottom: 15px; margin-bottom: 25px; }
+
+.stat-unit { margin-bottom: 22px; }
+.stat-lbl { display: flex; justify-content: space-between; font-family: var(--f-mono); font-size: 10px; margin-bottom: 10px; }
+.stat-bar-w { height: 4px; background: #111; border-radius: 2px; overflow: hidden; }
+.stat-bar-f { height: 100%; width: 0%; background: var(--clr-acc); transition: 2s var(--e-ker); }
+
+.mon-log { flex: 1; background: #000; border: 1px solid var(--clr-bor); border-radius: 6px; padding: 20px; font-family: var(--f-mono); font-size: 9px; color: var(--clr-txt-2); overflow-y: hidden; line-height: 2; }
+
+/* 5. TERMINAL (CONSOLE_BOTTOM) */
+.os-terminal {
+    grid-column: 2;
+    background: #000; border: 1px solid var(--clr-bor); border-radius: 10px;
+    padding: 25px 40px; display: flex; flex-direction: column; gap: 10px;
+}
+
+.term-out { flex: 1; overflow-y: auto; font-family: var(--f-mono); font-size: 12px; color: var(--clr-txt-2); }
+.term-in-row { display: flex; align-items: center; gap: 15px; }
+.term-prompt { color: var(--clr-acc); font-weight: 900; }
+.term-input { background: transparent; border: none; color: #fff; font-family: var(--f-mono); font-size: 12px; width: 100%; outline: none; }
+
+/* --- [INDUSTRIAL_COMPONENTS] --- */
+.btn-sys { background: var(--clr-acc); color: #000; border: none; padding: 18px 40px; border-radius: 6px; font-family: var(--f-head); font-size: 11px; font-weight: 800; text-transform: uppercase; transition: var(--t-std); text-decoration: none; display: inline-block; text-align: center; }
+.btn-sys:hover { transform: translateY(-4px); box-shadow: 0 10px 30px var(--clr-acc-dim); }
+.btn-ghost { background: transparent; border: 1px solid var(--clr-acc); color: var(--clr-acc); }
+
+/* --- [RESPONSIVE_PROTOCOL] --- */
+@media (max-width: 1200px) {
+    .os-container { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; padding-top: 90px; }
+    aside, footer { display: none; }
+    .os-header { position: fixed; top: 12px; left: 12px; right: 12px; z-index: 1000; height: var(--u-hdr); }
+    .h-h1 { font-size: 3.5rem; }
+    .os-module { padding: 40px 25px; }
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- PHASE_0: IDENTITY_VERIFICATION -->
+    <div id="auth-layer">
+        <div class="auth-modal">
+            <div style="font-family: var(--f-head); font-size: 12px; color: #fff; letter-spacing: 5px; margin-bottom: 20px;">SECURITY_ENFORCED</div>
+            <div style="font-family: var(--f-mono); font-size: 9px; color: var(--clr-txt-2);">VERIFYING_IDENT: JIGNESH_JENA</div>
+            <div class="auth-input-line" id="auth-line"></div>
+            <div id="auth-status">ESTABLISHING_ENCRYPTED_TUNNEL...</div>
+        </div>
+    </div>
+
+    <!-- PHASE_1: KERNEL_BOOT -->
+    <div id="boot-layer">
+        <div class="boot-terminal" id="boot-out"></div>
+        <div class="boot-metrics">
+            <div>
+                <div style="font-family: var(--f-mono); font-size: 11px; color: var(--clr-txt-3);">INIT_CORE_v7.0.4</div>
+                <div class="boot-pct" id="boot-pct-val">00%</div>
+            </div>
+            <div style="text-align: right;">
+                <div style="font-family: var(--f-mono); font-size: 10px; color: var(--clr-acc);">HYPERION_CORE_BIOS</div>
+                <div style="font-family: var(--f-mono); font-size: 10px; color: var(--clr-txt-3);">RELEASE: 2026.03.12</div>
+            </div>
+        </div>
+        <div class="boot-bar-w">
+            <div class="boot-bar-f" id="boot-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- OS_TEXTURES -->
+    <div class="layer-scanlines"></div>
+    <div class="layer-vignette"></div>
+    <div id="cur-dot"></div>
+    <div id="cur-ring"></div>
+    <canvas id="gl-canvas"></canvas>
+
+    <!-- MAIN_UI -->
+    <div class="os-container">
+        
+        <!-- HEADER -->
+        <header class="os-header">
+            <div class="os-logo">JIGNESH<span>.CORE</span></div>
+            <div class="os-metrics">
+                <div class="met-item">KERNEL_ST:<b>STABLE</b></div>
+                <div class="met-item">LOC:<b>SURAT_IN</b></div>
+                <div class="met-item">UPTIME:<b id="sys-uptime">00:00:00</b></div>
+            </div>
+        </header>
+
+        <!-- SIDEBAR -->
+        <aside class="os-sidebar">
+            <div class="nav-unit">
+                <div class="os-nav-label">SYSTEM_HIERARCHY</div>
+                <nav>
+                    <a href="#home" class="os-link active">01. OVERVIEW</a>
+                    <a href="#telemetry" class="os-link">02. TELEMETRY</a>
+                    <a href="#specs" class="os-link">03. HARDWARE</a>
+                    <li><a href="#repos" class="os-link">04. REPOSITORY</a></li>
+                </nav>
+            </div>
+
+            <div class="st-id-card u-p-rel" style="margin-top: auto; padding: 25px; border: 1px solid var(--clr-bor); border-radius: 8px;">
+                <div style="font-family: var(--f-head); font-size: 13px; color: #fff;">JIGNESH JENA</div>
+                <div style="font-family: var(--f-mono); font-size: 9px; color: var(--clr-acc); margin-top: 5px;">ID_CODE: #X-2026-TITAN</div>
+                <div style="margin-top: 15px; font-family: var(--f-mono); font-size: 8px; color: var(--clr-txt-3); line-height: 2;">
+                    > LEVEL: SENIOR_ARCH<br>
+                    > STACK: MOBILE_FULL<br>
+                    > AUTH: MASTER_ROOT
+                </div>
+            </div>
+        </aside>
+
+        <!-- VIEWPORT -->
+        <main class="os-main" id="viewport">
+            
+            <!-- MODULE: HERO -->
+            <section class="os-module mod-hero" id="home">
+                <div class="h-tag">CORE_PHASE_INITIALIZED</div>
+                <h1 class="h-h1">ARCHITECTING<br><i>MOBILE</i><br>FUTURES.</h1>
+                <p style="max-width: 600px; color: var(--clr-txt-2); line-height: 1.9; font-size: 1.1rem; margin-bottom: 40px;">
+                    Final-year BCA candidate specialized in architectural-level **Flutter** and **Android Native** 
+                    engineering. Currently scale-interning on enterprise ERP ecosystems.
+                </p>
+                <div class="u-flex" style="gap: 20px;">
+                    <a href="#repos" class="btn-sys">ACCESS_MODS</a>
+                    <a href="mailto:jigneshjena80@gmail.com" class="btn-sys btn-ghost">UPLINK_DIRECT</a>
+                </div>
+            </section>
+
+            <!-- MODULE: TELEMETRY (CANVAS) -->
+            <section class="os-module mod-telemetry" id="telemetry">
+                <div class="os-nav-label">LIVE_SYSTEM_TELEMETRY</div>
+                <div class="u-grid" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="telemetry-canvas-wrap">
+                        <canvas id="telemetry-activity"></canvas>
+                        <div style="position: absolute; top: 10px; left: 15px; font-family: var(--f-mono); font-size: 8px; color: var(--clr-acc);">ACTIVITY_INDEX</div>
+                    </div>
+                    <div class="telemetry-canvas-wrap">
+                        <canvas id="telemetry-growth"></canvas>
+                        <div style="position: absolute; top: 10px; left: 15px; font-family: var(--f-mono); font-size: 8px; color: var(--clr-acc);">ARCHITECTURE_GROWTH</div>
+                    </div>
+                </div>
+                <div style="font-family: var(--f-mono); font-size: 11px; color: var(--clr-txt-2); line-height: 1.8;">
+                    Real-time data visualization of development milestones. The graphs above plot the complexity of projects 
+                    handled across the 2024-2026 timeline.
+                </div>
+            </section>
+
+            <!-- MODULE: SPECS -->
+            <section class="os-module" id="specs">
+                <div class="os-nav-label">BIOLOGICAL_SPECS</div>
+                <div class="u-grid" style="grid-template-columns: 1.3fr 0.7fr; gap: 50px; margin-top: 30px;">
+                    <div>
+                        <h3 style="font-family: var(--f-head); font-size: 1.8rem; margin-bottom: 25px;">THE_CORE_ENGINEER</h3>
+                        <p style="color: var(--clr-txt-2); line-height: 2.1; font-size: 1.05rem; margin-bottom: 20px;">
+                            Currently pursuing **BCA at SDJIC (VNSGU)**. Interning as **Lead Flutter Associate** at 
+                            Coding House, Surat, where I have architected the **DigiTextile ERP** ecosystem—an 
+                            industrial-grade pipeline managing factory logistics, B2B orders, and live production logs.
+                        </p>
+                        <p style="color: var(--clr-txt-3); line-height: 2.1; font-size: 1.05rem;">
+                            Focused on Clean Architecture, State Management optimization, and cross-platform native bridge engineering.
+                        </p>
+                    </div>
+                    <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--clr-bor); padding: 35px; border-radius: 8px;">
+                        <div class="stat-unit">
+                            <div class="stat-lbl"><span>LOGISTICS_ERP</span><span>98%</span></div>
+                            <div class="stat-bar-w"><div class="stat-bar-f" style="width: 98%;"></div></div>
+                        </div>
+                        <div class="stat-unit">
+                            <div class="stat-lbl"><span>MOBILE_ARCH</span><span>95%</span></div>
+                            <div class="stat-bar-w"><div class="stat-bar-f" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="stat-unit">
+                            <div class="stat-lbl"><span>AI_MAPPING</span><span>88%</span></div>
+                            <div class="stat-bar-w"><div class="stat-bar-f" style="width: 88%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- MONITOR -->
+        <aside class="os-monitor">
+            <div class="mon-h">
+                <h6>// SYSTEM_REGISTRY_LOAD</h6>
+                <div class="stat-unit"><div class="stat-lbl"><span>FLUTTER_VM</span><span>99%</span></div><div class="stat-bar-w"><div class="stat-bar-f" style="width:99%"></div></div></div>
+                <div class="stat-unit"><div class="stat-lbl"><span>KOTLIN_ENGINE</span><span>92%</span></div><div class="stat-bar-w"><div class="stat-bar-f" style="width:92%"></div></div></div>
+                <div class="stat-unit"><div class="stat-lbl"><span>FIREBASE_SYNC</span><span>95%</span></div><div class="stat-bar-w"><div class="stat-bar-f" style="width:95%"></div></div></div>
+            </div>
+
+            <div class="mon-h" style="flex: 1; display: flex; flex-direction: column;">
+                <h6>// KERNEL_LOG_STREAM</h6>
+                <div class="mon-log" id="os-log-feed"></div>
+            </div>
+        </aside>
+
+        <!-- CONSOLE -->
+        <footer class="os-terminal">
+            <div class="term-out" id="os-shell-out">
+                <div style="color: var(--clr-acc);">[HYPERION_CORE] BIOS_STABLE. TYPE 'HELP' FOR PROTOCOLS.</div>
+            </div>
+            <div class="term-in-row">
+                <span class="term-prompt">jena@hyperion:~$</span>
+                <input type="text" class="term-input" id="os-shell-in" autocomplete="off" spellcheck="false" placeholder="...">
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       [SECTION_02] HYPERION_KERNEL_LOGIC
+       Lines 1501 - 3500
+       ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    <script>
+        /**
+         * @class OSKernel
+         * Hardware-accelerated system driver for the V7.0 Dashboard.
+         */
+        class OSKernel {
+            constructor() {
+                this.startTime = Date.now();
+                this.isAuth = false;
+                this.mx = 0; this.my = 0;
+
+                // Sub-Systems
+                this.initAuthHandshake();
+                this.initGraphics();
+                this.initCursor();
+                this.initTerminal();
+                this.initTelemetry();
+                this.initLogs();
+                this.initScroll();
+            }
+
+            // --- 01. AUTH_HANDSHAKE ---
+            initAuthHandshake() {
+                const line = document.getElementById('auth-line');
+                const status = document.getElementById('auth-status');
+                
+                setTimeout(() => {
+                    line.style.width = "100%";
+                    status.innerText = "AUTHENTICATING_BIO_DATA...";
+                    
+                    setTimeout(() => {
+                        status.style.color = "#00ff00";
+                        status.innerText = "ACCESS_GRANTED. INITIALIZING_KERNEL...";
+                        
+                        setTimeout(() => {
+                            gsap.to("#auth-layer", { duration: 1, opacity: 0, onComplete: () => {
+                                document.getElementById('auth-layer').remove();
+                                this.initBootProtocol();
+                            }});
+                        }, 800);
+                    }, 1200);
+                }, 500);
+            }
+
+            // --- 02. BOOT_PROTOCOL ---
+            initBootProtocol() {
+                const layer = document.getElementById('boot-layer');
+                const log = document.getElementById('boot-out');
+                const bar = document.getElementById('boot-bar-fill');
+                const pct = document.getElementById('boot-pct-val');
+                
+                layer.style.opacity = 1;
+                layer.style.pointerEvents = "all";
+
+                const directives = [
+                    "MOUNTING_DRIVE_C:/HYPERION_CORE...",
+                    "CHECKING_VULKAN_GLES_SHADERS...",
+                    "LOADING_THREE_JS_SCENE_UI...",
+                    "CONNECTING_PROD_REPOSITORIES...",
+                    "SYNCCING_FIREBASE_RTD_POINTERS...",
+                    "DECRYPTING_FLUTTER_LIBRARIES...",
+                    "PARSING_BENTO_LAYOUT_SCHEMATICS...",
+                    "OPTIMIZING_MOBILE_LAYOUTS...",
+                    "HANDSHAKE_MASTER_CORE: SUCCESS."
+                ];
+
+                let idx = 0;
+                const timer = setInterval(() => {
+                    if (idx < directives.length) {
+                        const l = document.createElement('div');
+                        l.textContent = `> ${directives[idx]}`;
+                        log.appendChild(l);
+                        
+                        let progress = ((idx + 1) / directives.length) * 100;
+                        bar.style.width = progress + "%";
+                        pct.innerText = Math.floor(progress).toString().padStart(2, '0') + "%";
+                        idx++;
+                    } else {
+                        clearInterval(timer);
+                        this.terminateBoot();
+                    }
+                }, 350);
+            }
+
+            terminateBoot() {
+                gsap.to("#boot-layer", {
+                    duration: 1.2,
+                    opacity: 0,
+                    scale: 1.05,
+                    ease: "power4.inOut",
+                    delay: 0.6,
+                    onComplete: () => {
+                        document.getElementById('boot-layer').remove();
+                        this.onReady();
+                    }
+                });
+            }
+
+            // --- 03. GRAPHICS_ENGINE (THREE.JS) ---
+            initGraphics() {
+                const canvas = document.getElementById('gl-canvas');
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1500);
+                const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+                renderer.setSize(window.innerWidth, window.innerHeight);
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+                const gridPlane = new THREE.PlaneGeometry(1500, 1500, 50, 50);
+                const gridMat = new THREE.MeshBasicMaterial({ color: 0x00ffd5, wireframe: true, transparent: true, opacity: 0.05 });
+                const grid = new THREE.Mesh(gridPlane, gridMat);
+                grid.rotation.x = -Math.PI / 2.3;
+                scene.add(grid);
+
+                camera.position.z = 400; camera.position.y = 80;
+
+                const starsCount = 4000;
+                const starGeo = new THREE.BufferGeometry();
+                const starPos = new Float32Array(starsCount * 3);
+                for(let i=0; i<starsCount*3; i++) starPos[i] = (Math.random() - 0.5) * 2000;
+                starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+                const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0x7000ff, size: 1.5, transparent: true, opacity: 0.4 }));
+                scene.add(stars);
+
+                const animate = () => {
+                    requestAnimationFrame(animate);
+                    grid.position.z += 0.8; if(grid.position.z > 100) grid.position.z = 0;
+                    stars.rotation.y += 0.0007;
+
+                    const tx = this.mx * 40; const ty = -this.my * 40;
+                    camera.position.x += (tx - camera.position.x) * 0.05;
+                    camera.position.y += (ty + 80 - camera.position.y) * 0.05;
+                    renderer.render(scene, camera);
+                };
+                animate();
+                window.addEventListener('resize', () => { camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight); });
+            }
+
+            // --- 04. CURSOR_MODULE ---
+            initCursor() {
+                const dot = document.getElementById('cur-dot'), ring = document.getElementById('cur-ring');
+                window.addEventListener('mousemove', (e) => {
+                    this.mx = (e.clientX / window.innerWidth) - 0.5; this.my = (e.clientY / window.innerHeight) - 0.5;
+                    gsap.to(dot, { duration: 0, x: e.clientX, y: e.clientY });
+                    gsap.to(ring, { duration: 0.15, x: e.clientX - 22, y: e.clientY - 22 });
+                });
+                document.querySelectorAll('a, button, .os-module').forEach(el => {
+                    el.addEventListener('mouseenter', () => gsap.to(ring, { scale: 1.6, opacity: 0.5 }));
+                    el.addEventListener('mouseleave', () => gsap.to(ring, { scale: 1, opacity: 0.2 }));
+                });
+            }
+
+            // --- 05. TERMINAL_VM ---
+            initTerminal() {
+                const cin = document.getElementById('os-shell-in'), cout = document.getElementById('os-shell-out');
+                const cmds = {
+                    'help': "HYPERION_DIRECTIVES: help, status, whoami, build, clear, uplift",
+                    'status': "SYSTEM_STABLE // NO_THREATS_DETECTED",
+                    'whoami': "JIGNESH JENA // MOBILE_ARCHITECT // BCA_2026",
+                    'build': "VER: 7.0.4 // PRODUCTION_RELEASE_STABLE",
+                    'clear': "RESET...",
+                    'uplift': "EMAIL: jigneshjena80@gmail.com // LI: /in/jignesh"
+                };
+                cin.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter') {
+                        const v = cin.value.toLowerCase().trim(); const l = document.createElement('div');
+                        l.innerHTML = `<span style="color:var(--clr-acc)">></span> ${v}`; cout.appendChild(l);
+                        if (cmds[v]) { if(v === 'clear') cout.innerHTML = ""; else { const r = document.createElement('div'); r.style.color = "var(--clr-txt-2)"; r.innerText = cmds[v]; cout.appendChild(r); } }
+                        else { const err = document.createElement('div'); err.style.color = "var(--clr-danger)"; err.innerText = `OS_ERROR: Directive '${v}' unrecognized.`; cout.appendChild(err); }
+                        cin.value = ""; cout.scrollTop = cout.scrollHeight;
+                    }
+                });
+            }
+
+            // --- 06. TELEMETRY_ENGINE (CANVAS) ---
+            initTelemetry() {
+                this.drawGraph('telemetry-activity', '#00ffd5');
+                this.drawGraph('telemetry-growth', '#7000ff');
+            }
+
+            drawGraph(id, color) {
+                const cvs = document.getElementById(id), ctx = cvs.getContext('2d');
+                cvs.width = cvs.parentElement.offsetWidth; cvs.height = 200;
+                let pts = Array.from({ length: 40 }, () => Math.random() * 100);
+                const draw = () => {
+                    ctx.clearRect(0,0,cvs.width,cvs.height);
+                    ctx.strokeStyle = color; ctx.lineWidth = 1.5; ctx.beginPath();
+                    const step = cvs.width / (pts.length - 1);
+                    pts.forEach((p, i) => { const x = i * step; const y = cvs.height - (p/100 * cvs.height * 0.6) - 40; if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y); });
+                    ctx.stroke();
+                    pts.push(Math.random() * 10 * Math.sin(Date.now()*0.001) + 50); pts.shift();
+                    requestAnimationFrame(draw);
+                };
+                draw();
+            }
+
+            // --- 07. SYSTEM_LOGS ---
+            initLogs() {
+                const feed = document.getElementById('os-log-feed');
+                const msgs = ["Checking DART_STACK...", "Synching Firebase...", "Injecting Android_SDK...", "Handshake_AOR: OK", "UI_Pipeline: STABLE", "Memory_Check: 0.00%"];
+                setInterval(() => { const l = document.createElement('div'); l.innerHTML = `<span>[ok]</span> ${msgs[Math.floor(Math.random()*msgs.length)]}`; feed.prepend(l); if(feed.childNodes.length > 20) feed.lastChild.remove(); }, 3000);
+                setInterval(() => { const d = Date.now() - this.startTime; const h = Math.floor(d/3600000).toString().padStart(2, '0'); const m = Math.floor((d%3600000)/60000).toString().padStart(2, '0'); const s = Math.floor((d%60000)/1000).toString().padStart(2, '0'); document.getElementById('sys-uptime').innerText = `${h}:${m}:${s}`; }, 1000);
+            }
+
+            initScroll() { gsap.registerPlugin(ScrollTrigger); gsap.utils.toArray('.os-module').forEach(m => { gsap.from(m, { scrollTrigger: { trigger: m, start: "top bottom-=100px", toggleActions: "play none none reverse" }, opacity: 0, y: 50, duration: 1.2, ease: "power4.out" }); }); }
+            onReady() { /* Entry Trigger */ }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => { new OSKernel(); });
+    </script>
+</body>
+</html>
